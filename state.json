@@ -274307,5 +274307,1030 @@
         "partnerEventId": "771"
       }
     }
+  },
+  "2aziz47kp0a2ed3qw1pmooys4": {
+    "description": "Servette vs Lausanne-Sport",
+    "competition": "Super League",
+    "date": "2026-11-28",
+    "substitutions": {
+      "3002892633": {
+        "typeId": "18",
+        "eventIdNum": "496",
+        "timeMin": "57",
+        "timeSec": "6",
+        "playerId": "9tgwyvago2lpzjd273u30setw",
+        "playerName": "E. Molebe",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "497"
+      },
+      "3002892637": {
+        "typeId": "19",
+        "eventIdNum": "497",
+        "timeMin": "57",
+        "timeSec": "6",
+        "playerId": "3qcjzsb466tfri5yrj35wztw4",
+        "playerName": "L. Nene",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "496"
+      },
+      "3002898157": {
+        "typeId": "18",
+        "eventIdNum": "673",
+        "timeMin": "65",
+        "timeSec": "15",
+        "playerId": "9a4i8i66bch7834l9vmmgg55g",
+        "playerName": "M. Lambourde",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "674"
+      },
+      "3002898159": {
+        "typeId": "19",
+        "eventIdNum": "674",
+        "timeMin": "65",
+        "timeSec": "15",
+        "playerId": "9qztg0hybzpm1og4dh2z0s89h",
+        "playerName": "S. Mráz",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "673"
+      },
+      "3002898209": {
+        "typeId": "18",
+        "eventIdNum": "675",
+        "timeMin": "65",
+        "timeSec": "19",
+        "playerId": "33yauarx84sam5u05vgyqxfxl",
+        "playerName": "J. Karlsson",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "676"
+      },
+      "3002898213": {
+        "typeId": "19",
+        "eventIdNum": "676",
+        "timeMin": "65",
+        "timeSec": "19",
+        "playerId": "6ita8t40qk3b85mrqpq71gjys",
+        "playerName": "D. Fofana",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "675"
+      },
+      "3002901261": {
+        "typeId": "18",
+        "eventIdNum": "588",
+        "timeMin": "68",
+        "timeSec": "50",
+        "playerId": "8lx7ynn9g358g7icf8f0jxjx0",
+        "playerName": "I. Bah Mendes",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "589"
+      },
+      "3002901269": {
+        "typeId": "19",
+        "eventIdNum": "589",
+        "timeMin": "68",
+        "timeSec": "50",
+        "playerId": "4925210zy04qv4cliok72f578",
+        "playerName": "Omar Janneh",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "588"
+      },
+      "3002900759": {
+        "typeId": "18",
+        "eventIdNum": "581",
+        "timeMin": "68",
+        "timeSec": "53",
+        "playerId": "615ger5z8xeb36lqke8rz7od0",
+        "playerName": "S. NDiaye",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "582"
+      },
+      "3002900765": {
+        "typeId": "19",
+        "eventIdNum": "582",
+        "timeMin": "68",
+        "timeSec": "53",
+        "playerId": "1n0y675l767w55pipq5lgj1zp",
+        "playerName": "F. Mollet",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "581"
+      },
+      "3002905155": {
+        "typeId": "18",
+        "eventIdNum": "797",
+        "timeMin": "76",
+        "timeSec": "48",
+        "playerId": "4ailqzdhrb1nct63qnanpb5lg",
+        "playerName": "J. Sida",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "798"
+      },
+      "3002905159": {
+        "typeId": "19",
+        "eventIdNum": "798",
+        "timeMin": "76",
+        "timeSec": "48",
+        "playerId": "vc2knr7mu8n12alvmx7fzj10",
+        "playerName": "T. Ouattara",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "797"
+      },
+      "3002906313": {
+        "typeId": "18",
+        "eventIdNum": "655",
+        "timeMin": "79",
+        "timeSec": "5",
+        "playerId": "7gucwiumucvtm7zcnecv21z4k",
+        "playerName": "S. Traore",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "656"
+      },
+      "3002906317": {
+        "typeId": "19",
+        "eventIdNum": "656",
+        "timeMin": "79",
+        "timeSec": "5",
+        "playerId": "3ucy773lu8crl3jx76q73376c",
+        "playerName": "T. Cordier",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "655"
+      },
+      "3002906357": {
+        "typeId": "18",
+        "eventIdNum": "657",
+        "timeMin": "79",
+        "timeSec": "9",
+        "playerId": "csd7qb9u0a9am2ltse9w31uz8",
+        "playerName": "T. Bergvall",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "658"
+      },
+      "3002906369": {
+        "typeId": "19",
+        "eventIdNum": "658",
+        "timeMin": "79",
+        "timeSec": "9",
+        "playerId": "3ydhsw2r2ikpzlmxz0yoesr2s",
+        "playerName": "T. Jashari",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "657"
+      },
+      "3002910239": {
+        "typeId": "18",
+        "eventIdNum": "895",
+        "timeMin": "85",
+        "timeSec": "15",
+        "playerId": "diu1p03bogaua3qvqvkqq83kk",
+        "playerName": "T. Lopes",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "896"
+      },
+      "3002910243": {
+        "typeId": "19",
+        "eventIdNum": "896",
+        "timeMin": "85",
+        "timeSec": "15",
+        "playerId": "76x32j82gzrm9x3l1179xamms",
+        "playerName": "M. Wood",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "895"
+      },
+      "3002910289": {
+        "typeId": "18",
+        "eventIdNum": "897",
+        "timeMin": "85",
+        "timeSec": "19",
+        "playerId": "d9np2jsg99wf8jbsifwfy78id",
+        "playerName": "D. Douline",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "898"
+      },
+      "3002910293": {
+        "typeId": "19",
+        "eventIdNum": "898",
+        "timeMin": "85",
+        "timeSec": "19",
+        "playerId": "a9tmd9tjrbbc78uc6qrolz4es",
+        "playerName": "J. Simo",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "897"
+      }
+    }
+  },
+  "6ha7iem2ahu67zilhqww36z8": {
+    "description": "Wil vs Yverdon Sport",
+    "competition": "Challenge League",
+    "date": "2026-11-28",
+    "substitutions": {
+      "3002739025": {
+        "typeId": "18",
+        "eventIdNum": "477",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "8x90ig585xb76bvfgv57g0edx",
+        "playerName": "A. Sauthier",
+        "teamId": "1zamjwj53fwzcw97cs9awc3hr",
+        "teamName": "Yverdon Sport",
+        "partnerEventId": "478"
+      },
+      "3002739031": {
+        "typeId": "19",
+        "eventIdNum": "478",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "9g4591ffmh21o0hlw3zt17wno",
+        "playerName": "L. Bittarelli",
+        "teamId": "1zamjwj53fwzcw97cs9awc3hr",
+        "teamName": "Yverdon Sport",
+        "partnerEventId": "477"
+      },
+      "3002739427": {
+        "typeId": "18",
+        "eventIdNum": "480",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "3x63opc8ut175glhsnwpzo1jp",
+        "playerName": "O. Doumbia",
+        "teamId": "1zamjwj53fwzcw97cs9awc3hr",
+        "teamName": "Yverdon Sport",
+        "partnerEventId": "481"
+      },
+      "3002739433": {
+        "typeId": "19",
+        "eventIdNum": "481",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "d8n51u9zqf35s4z8565dv1hbd",
+        "playerName": "V. Fazliu",
+        "teamId": "1zamjwj53fwzcw97cs9awc3hr",
+        "teamName": "Yverdon Sport",
+        "partnerEventId": "480"
+      },
+      "3002770827": {
+        "typeId": "18",
+        "eventIdNum": "603",
+        "timeMin": "69",
+        "timeSec": "31",
+        "playerId": "e3sythuagdprdhgujtpxof2fo",
+        "playerName": "L. Breedijk",
+        "teamId": "988hdd0jedgyvm4978w95vma9",
+        "teamName": "Wil",
+        "partnerEventId": "604"
+      },
+      "3002770833": {
+        "typeId": "19",
+        "eventIdNum": "604",
+        "timeMin": "69",
+        "timeSec": "31",
+        "playerId": "58o6xerpdn7qh8lj6u877ji8k",
+        "playerName": "P. Fischer",
+        "teamId": "988hdd0jedgyvm4978w95vma9",
+        "teamName": "Wil",
+        "partnerEventId": "603"
+      },
+      "3002770735": {
+        "typeId": "18",
+        "eventIdNum": "601",
+        "timeMin": "69",
+        "timeSec": "33",
+        "playerId": "b9ijbe1wax32ejcwfutqx02l0",
+        "playerName": "A. Rexhaj",
+        "teamId": "988hdd0jedgyvm4978w95vma9",
+        "teamName": "Wil",
+        "partnerEventId": "602"
+      },
+      "3002770737": {
+        "typeId": "19",
+        "eventIdNum": "602",
+        "timeMin": "69",
+        "timeSec": "33",
+        "playerId": "cug8yggiiayrk4ye73o8cup04",
+        "playerName": "B. Keita",
+        "teamId": "988hdd0jedgyvm4978w95vma9",
+        "teamName": "Wil",
+        "partnerEventId": "601"
+      },
+      "3002778789": {
+        "typeId": "18",
+        "eventIdNum": "682",
+        "timeMin": "74",
+        "timeSec": "50",
+        "playerId": "92l4imb6pgbylmayl2rfo6kq2",
+        "playerName": "T. Staubli",
+        "teamId": "988hdd0jedgyvm4978w95vma9",
+        "teamName": "Wil",
+        "partnerEventId": "683"
+      },
+      "3002778791": {
+        "typeId": "19",
+        "eventIdNum": "683",
+        "timeMin": "74",
+        "timeSec": "50",
+        "playerId": "f5jcq31j5jhiijx1e3kwvcbv8",
+        "playerName": "P. Weber",
+        "teamId": "988hdd0jedgyvm4978w95vma9",
+        "teamName": "Wil",
+        "partnerEventId": "682"
+      },
+      "3002779651": {
+        "typeId": "18",
+        "eventIdNum": "838",
+        "timeMin": "78",
+        "timeSec": "0",
+        "playerId": "c9j7c48pi9fnzurvg4a3lgvtg",
+        "playerName": "E. Pasche",
+        "teamId": "1zamjwj53fwzcw97cs9awc3hr",
+        "teamName": "Yverdon Sport",
+        "partnerEventId": "839"
+      },
+      "3002779663": {
+        "typeId": "19",
+        "eventIdNum": "839",
+        "timeMin": "78",
+        "timeSec": "0",
+        "playerId": "4u3a2of48aik9mqbdhryluelm",
+        "playerName": "R. Golliard",
+        "teamId": "1zamjwj53fwzcw97cs9awc3hr",
+        "teamName": "Yverdon Sport",
+        "partnerEventId": "838"
+      },
+      "3002779719": {
+        "typeId": "18",
+        "eventIdNum": "840",
+        "timeMin": "78",
+        "timeSec": "5",
+        "playerId": "6d6zesysbzube6wqmdngqg4r8",
+        "playerName": "M. Okuka",
+        "teamId": "1zamjwj53fwzcw97cs9awc3hr",
+        "teamName": "Yverdon Sport",
+        "partnerEventId": "841"
+      },
+      "3002779727": {
+        "typeId": "19",
+        "eventIdNum": "841",
+        "timeMin": "78",
+        "timeSec": "5",
+        "playerId": "aqq3jgzwsorxi47qnegthv2s5",
+        "playerName": "H. Sessolo",
+        "teamId": "1zamjwj53fwzcw97cs9awc3hr",
+        "teamName": "Yverdon Sport",
+        "partnerEventId": "840"
+      },
+      "3002788609": {
+        "typeId": "18",
+        "eventIdNum": "905",
+        "timeMin": "84",
+        "timeSec": "40",
+        "playerId": "c26ssv8g9e3pcmh5ap3fqpp0p",
+        "playerName": "V. Kongsro",
+        "teamId": "1zamjwj53fwzcw97cs9awc3hr",
+        "teamName": "Yverdon Sport",
+        "partnerEventId": "906"
+      },
+      "3002788621": {
+        "typeId": "19",
+        "eventIdNum": "906",
+        "timeMin": "84",
+        "timeSec": "40",
+        "playerId": "9ub967zhsnua8fvvvp0vlkb2s",
+        "playerName": "M. Kanoute",
+        "teamId": "1zamjwj53fwzcw97cs9awc3hr",
+        "teamName": "Yverdon Sport",
+        "partnerEventId": "905"
+      },
+      "3002789657": {
+        "typeId": "18",
+        "eventIdNum": "754",
+        "timeMin": "86",
+        "timeSec": "30",
+        "playerId": "5zy5lh6c1uqc5qqaygdyd3xpm",
+        "playerName": "N. Rupp",
+        "teamId": "988hdd0jedgyvm4978w95vma9",
+        "teamName": "Wil",
+        "partnerEventId": "755"
+      },
+      "3002789665": {
+        "typeId": "19",
+        "eventIdNum": "755",
+        "timeMin": "86",
+        "timeSec": "30",
+        "playerId": "44zgxharfjiromlhh260vecq",
+        "playerName": "D. Jaćović",
+        "teamId": "988hdd0jedgyvm4978w95vma9",
+        "teamName": "Wil",
+        "partnerEventId": "754"
+      }
+    }
+  },
+  "63ogd8o2cyz9s2h62lzt4mxg": {
+    "description": "Xamax vs Stade Nyonnais",
+    "competition": "Challenge League",
+    "date": "2026-11-28",
+    "substitutions": {
+      "3002742387": {
+        "typeId": "18",
+        "eventIdNum": "360",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "7md3kkbn6mxaj8qy3xel5jqj8",
+        "playerName": "A. Azemi",
+        "teamId": "6298wfdiblmkqf747cilzuh8o",
+        "teamName": "Xamax",
+        "partnerEventId": "361"
+      },
+      "3002742395": {
+        "typeId": "19",
+        "eventIdNum": "361",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "awt38idua80bt2qsebqj4knx0",
+        "playerName": "L. Veya",
+        "teamId": "6298wfdiblmkqf747cilzuh8o",
+        "teamName": "Xamax",
+        "partnerEventId": "360"
+      },
+      "3002742525": {
+        "typeId": "18",
+        "eventIdNum": "362",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "domtyjq1wqykoc0jx9fojh82c",
+        "playerName": "V. Nvendo",
+        "teamId": "6298wfdiblmkqf747cilzuh8o",
+        "teamName": "Xamax",
+        "partnerEventId": "363"
+      },
+      "3002742539": {
+        "typeId": "19",
+        "eventIdNum": "363",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "2hcbxiiqe3jluyw2w4j5t8mqc",
+        "playerName": "J. Unjanque",
+        "teamId": "6298wfdiblmkqf747cilzuh8o",
+        "teamName": "Xamax",
+        "partnerEventId": "362"
+      },
+      "3002770409": {
+        "typeId": "18",
+        "eventIdNum": "644",
+        "timeMin": "66",
+        "timeSec": "37",
+        "playerId": "b8wvffslglz9y5w64me7h71wq",
+        "playerName": "M. Regillo",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "645"
+      },
+      "3002770413": {
+        "typeId": "19",
+        "eventIdNum": "645",
+        "timeMin": "66",
+        "timeSec": "37",
+        "playerId": "7ycpgv4tzg18xktxl6m1ov4t0",
+        "playerName": "C. Betoubam",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "644"
+      },
+      "3002770477": {
+        "typeId": "18",
+        "eventIdNum": "646",
+        "timeMin": "66",
+        "timeSec": "42",
+        "playerId": "9dbhqp45xya5rulyokd1vglxw",
+        "playerName": "F. Ahuissou",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "647"
+      },
+      "3002770493": {
+        "typeId": "19",
+        "eventIdNum": "647",
+        "timeMin": "66",
+        "timeSec": "42",
+        "playerId": "6wu24xr09tziwxav5ws7kxno4",
+        "playerName": "J. Mandaka",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "646"
+      },
+      "3002770839": {
+        "typeId": "18",
+        "eventIdNum": "582",
+        "timeMin": "67",
+        "timeSec": "1",
+        "playerId": "32if369zhfmjnca6w72u1z2ll",
+        "playerName": "B. Diomande",
+        "teamId": "6298wfdiblmkqf747cilzuh8o",
+        "teamName": "Xamax",
+        "partnerEventId": "583"
+      },
+      "3002770845": {
+        "typeId": "19",
+        "eventIdNum": "583",
+        "timeMin": "67",
+        "timeSec": "1",
+        "playerId": "cqcobp6qusqbxstxxtduyzfth",
+        "playerName": "N. Gjorgjev",
+        "teamId": "6298wfdiblmkqf747cilzuh8o",
+        "teamName": "Xamax",
+        "partnerEventId": "582"
+      },
+      "3002779969": {
+        "typeId": "18",
+        "eventIdNum": "718",
+        "timeMin": "75",
+        "timeSec": "48",
+        "playerId": "l3cs4svcg1egw1ctb9qo6m8k",
+        "playerName": "M. Miguel",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "719"
+      },
+      "3002779975": {
+        "typeId": "19",
+        "eventIdNum": "719",
+        "timeMin": "75",
+        "timeSec": "48",
+        "playerId": "868v7nfa84r7cpe0uxrsahpn8",
+        "playerName": "F. Lentini",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "718"
+      },
+      "3002780773": {
+        "typeId": "18",
+        "eventIdNum": "665",
+        "timeMin": "76",
+        "timeSec": "38",
+        "playerId": "64e2mr93bbi0m2lro5ey4imzt",
+        "playerName": "L. Mulaj",
+        "teamId": "6298wfdiblmkqf747cilzuh8o",
+        "teamName": "Xamax",
+        "partnerEventId": "666"
+      },
+      "3002780777": {
+        "typeId": "19",
+        "eventIdNum": "666",
+        "timeMin": "76",
+        "timeSec": "38",
+        "playerId": "11tp6o47bdlsm3c1qx9y3lhck",
+        "playerName": "I. Keita",
+        "teamId": "6298wfdiblmkqf747cilzuh8o",
+        "teamName": "Xamax",
+        "partnerEventId": "665"
+      },
+      "3002796955": {
+        "typeId": "18",
+        "eventIdNum": "857",
+        "timeMin": "90",
+        "timeSec": "20",
+        "playerId": "jf2zx6sx28xfoomc56ldlst0",
+        "playerName": "E. Brandy",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "858"
+      },
+      "3002796965": {
+        "typeId": "19",
+        "eventIdNum": "858",
+        "timeMin": "90",
+        "timeSec": "20",
+        "playerId": "wpoornaq4npl818loqa71vro",
+        "playerName": "R. Philippin",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "857"
+      },
+      "3002797733": {
+        "typeId": "18",
+        "eventIdNum": "789",
+        "timeMin": "93",
+        "timeSec": "10",
+        "playerId": "11tp6o47bdlsm3c1qx9y3lhck",
+        "playerName": "I. Keita",
+        "teamId": "6298wfdiblmkqf747cilzuh8o",
+        "teamName": "Xamax",
+        "partnerEventId": "790"
+      },
+      "3002797743": {
+        "typeId": "19",
+        "eventIdNum": "790",
+        "timeMin": "93",
+        "timeSec": "10",
+        "playerId": "dfiu844td5td5ynvvgcc2fk7o",
+        "playerName": "Diogo Carraco",
+        "teamId": "6298wfdiblmkqf747cilzuh8o",
+        "teamName": "Xamax",
+        "partnerEventId": "789"
+      }
+    }
+  },
+  "2c366e8eoanaxbker5tqtw1sk": {
+    "description": "Vaduz vs Zürich",
+    "competition": "Super League",
+    "date": "2026-11-28",
+    "substitutions": {
+      "3002762807": {
+        "typeId": "18",
+        "eventIdNum": "579",
+        "timeMin": "61",
+        "timeSec": "48",
+        "playerId": "dldvsl5cgnzd5pqfm2h9uq3h0",
+        "playerName": "C. Konietzke",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "580"
+      },
+      "3002762815": {
+        "typeId": "19",
+        "eventIdNum": "580",
+        "timeMin": "61",
+        "timeSec": "48",
+        "playerId": "eqhi765dtajivacuf134i1rai",
+        "playerName": "J. Cabrera",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "579"
+      },
+      "3002762885": {
+        "typeId": "18",
+        "eventIdNum": "581",
+        "timeMin": "61",
+        "timeSec": "52",
+        "playerId": "cilk4jdge6x8rz043g84wistm",
+        "playerName": "M. Monsberger",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "582"
+      },
+      "3002762895": {
+        "typeId": "19",
+        "eventIdNum": "582",
+        "timeMin": "61",
+        "timeSec": "52",
+        "playerId": "1bfmemd4vj1dyeq0qrs18dhjo",
+        "playerName": "L. Akhalaia",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "581"
+      },
+      "3002763505": {
+        "typeId": "18",
+        "eventIdNum": "532",
+        "timeMin": "62",
+        "timeSec": "23",
+        "playerId": "bi49lcldxz8jubp72kgeke2y2",
+        "playerName": "K. Spadanuda",
+        "teamId": "3sb3j9l7dbjcalwpirp3u2f9g",
+        "teamName": "Zürich",
+        "partnerEventId": "533"
+      },
+      "3002763513": {
+        "typeId": "19",
+        "eventIdNum": "533",
+        "timeMin": "62",
+        "timeSec": "23",
+        "playerId": "8o2iv0qhfft5pgzm75ckuo0es",
+        "playerName": "D. Reverson",
+        "teamId": "3sb3j9l7dbjcalwpirp3u2f9g",
+        "teamName": "Zürich",
+        "partnerEventId": "532"
+      },
+      "3002771135": {
+        "typeId": "18",
+        "eventIdNum": "661",
+        "timeMin": "69",
+        "timeSec": "13",
+        "playerId": "1l9y46n47adq6puujt4pt072t",
+        "playerName": "N. Hasler",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "662"
+      },
+      "3002771143": {
+        "typeId": "19",
+        "eventIdNum": "662",
+        "timeMin": "69",
+        "timeSec": "13",
+        "playerId": "dpdsyn6l2oqdyiskbjg4pdsk",
+        "playerName": "M. Beeli",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "661"
+      },
+      "3002775071": {
+        "typeId": "18",
+        "eventIdNum": "628",
+        "timeMin": "72",
+        "timeSec": "42",
+        "playerId": "75h4biirv290kb4i6ewzcppn8",
+        "playerName": "D. Ramic",
+        "teamId": "3sb3j9l7dbjcalwpirp3u2f9g",
+        "teamName": "Zürich",
+        "partnerEventId": "629"
+      },
+      "3002775075": {
+        "typeId": "19",
+        "eventIdNum": "629",
+        "timeMin": "72",
+        "timeSec": "42",
+        "playerId": "exxkv65coe3l769z25gvk1ixg",
+        "playerName": "N. Di Giusto",
+        "teamId": "3sb3j9l7dbjcalwpirp3u2f9g",
+        "teamName": "Zürich",
+        "partnerEventId": "628"
+      },
+      "3002775143": {
+        "typeId": "18",
+        "eventIdNum": "630",
+        "timeMin": "72",
+        "timeSec": "47",
+        "playerId": "cpcsusb1mu0ex5sfqjimzqec4",
+        "playerName": "S. Hodza",
+        "teamId": "3sb3j9l7dbjcalwpirp3u2f9g",
+        "teamName": "Zürich",
+        "partnerEventId": "631"
+      },
+      "3002775147": {
+        "typeId": "19",
+        "eventIdNum": "631",
+        "timeMin": "72",
+        "timeSec": "47",
+        "playerId": "997f7zp6733mvgshg53bas3dg",
+        "playerName": "D. Lichtenstein",
+        "teamId": "3sb3j9l7dbjcalwpirp3u2f9g",
+        "teamName": "Zürich",
+        "partnerEventId": "630"
+      },
+      "3002790047": {
+        "typeId": "18",
+        "eventIdNum": "827",
+        "timeMin": "87",
+        "timeSec": "46",
+        "playerId": "9k3ri0ce8kyx875dygt8h5je2",
+        "playerName": "D. Schwizer",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "828"
+      },
+      "3002790057": {
+        "typeId": "19",
+        "eventIdNum": "828",
+        "timeMin": "87",
+        "timeSec": "46",
+        "playerId": "tyo5qfihcy6mg74tak3h7llg",
+        "playerName": "M. Sawadogo",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "827"
+      },
+      "3002790197": {
+        "typeId": "18",
+        "eventIdNum": "829",
+        "timeMin": "87",
+        "timeSec": "55",
+        "playerId": "ceeraj4iucjg6wavseu9i06i",
+        "playerName": "D. Djokic",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "830"
+      },
+      "3002790207": {
+        "typeId": "19",
+        "eventIdNum": "830",
+        "timeMin": "87",
+        "timeSec": "55",
+        "playerId": "30k2c1p6o00dtdqsw9ahv7giy",
+        "playerName": "L. Berisha",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "829"
+      }
+    }
+  },
+  "2a998ntybthtvg8a49k9y1kwk": {
+    "description": "Grasshoppers vs Basel",
+    "competition": "Super League",
+    "date": "2026-11-28",
+    "substitutions": {
+      "3002759617": {
+        "typeId": "18",
+        "eventIdNum": "670",
+        "timeMin": "59",
+        "timeSec": "59",
+        "playerId": "6tzrulqvl1ytj9907ueeanskq",
+        "playerName": "P. Otele",
+        "teamId": "5u18kvqiqhup2vd345dci1069",
+        "teamName": "Basel",
+        "partnerEventId": "671"
+      },
+      "3002759625": {
+        "typeId": "19",
+        "eventIdNum": "671",
+        "timeMin": "59",
+        "timeSec": "59",
+        "playerId": "d2dqd11a9koizwjaq93n4npt6",
+        "playerName": "K. Olaigbe",
+        "teamId": "5u18kvqiqhup2vd345dci1069",
+        "teamName": "Basel",
+        "partnerEventId": "670"
+      },
+      "3002759781": {
+        "typeId": "18",
+        "eventIdNum": "672",
+        "timeMin": "60",
+        "timeSec": "6",
+        "playerId": "eztoltv7xuc9xbpxpj1s0ial0",
+        "playerName": "Metinho",
+        "teamId": "5u18kvqiqhup2vd345dci1069",
+        "teamName": "Basel",
+        "partnerEventId": "673"
+      },
+      "3002759793": {
+        "typeId": "19",
+        "eventIdNum": "673",
+        "timeMin": "60",
+        "timeSec": "6",
+        "playerId": "7s1q4rd90gi1gwbko34fuvhlh",
+        "playerName": "X. Shaqiri",
+        "teamId": "5u18kvqiqhup2vd345dci1069",
+        "teamName": "Basel",
+        "partnerEventId": "672"
+      },
+      "3002760297": {
+        "typeId": "18",
+        "eventIdNum": "560",
+        "timeMin": "60",
+        "timeSec": "29",
+        "playerId": "a46irqckxabod18j2c0qfixre",
+        "playerName": "K. Goudmijn",
+        "teamId": "9dqlf92t42brv71kvaet67tm4",
+        "teamName": "Grasshoppers",
+        "partnerEventId": "561"
+      },
+      "3002760305": {
+        "typeId": "19",
+        "eventIdNum": "561",
+        "timeMin": "60",
+        "timeSec": "29",
+        "playerId": "lpl8b3l70f75dd64x2kyl2lm",
+        "playerName": "J. von Moos",
+        "teamId": "9dqlf92t42brv71kvaet67tm4",
+        "teamName": "Grasshoppers",
+        "partnerEventId": "560"
+      },
+      "3002760379": {
+        "typeId": "18",
+        "eventIdNum": "562",
+        "timeMin": "60",
+        "timeSec": "33",
+        "playerId": "aaafhdv3xfuvzg9xfnkt0trtg",
+        "playerName": "Lee Young-Jun",
+        "teamId": "9dqlf92t42brv71kvaet67tm4",
+        "teamName": "Grasshoppers",
+        "partnerEventId": "563"
+      },
+      "3002760391": {
+        "typeId": "19",
+        "eventIdNum": "563",
+        "timeMin": "60",
+        "timeSec": "33",
+        "playerId": "dnbhu3n4vs5c2p0h7i35c0h04",
+        "playerName": "D. Sahin",
+        "teamId": "9dqlf92t42brv71kvaet67tm4",
+        "teamName": "Grasshoppers",
+        "partnerEventId": "562"
+      },
+      "3002771095": {
+        "typeId": "18",
+        "eventIdNum": "632",
+        "timeMin": "69",
+        "timeSec": "46",
+        "playerId": "8ogdozprbfg9o8hzs3ppug9hw",
+        "playerName": "N. Rissi",
+        "teamId": "9dqlf92t42brv71kvaet67tm4",
+        "teamName": "Grasshoppers",
+        "partnerEventId": "633"
+      },
+      "3002771107": {
+        "typeId": "19",
+        "eventIdNum": "633",
+        "timeMin": "69",
+        "timeSec": "46",
+        "playerId": "2e6rif43men98uldjwrd2kd90",
+        "playerName": "N. Muci",
+        "teamId": "9dqlf92t42brv71kvaet67tm4",
+        "teamName": "Grasshoppers",
+        "partnerEventId": "632"
+      },
+      "3002771357": {
+        "typeId": "18",
+        "eventIdNum": "634",
+        "timeMin": "69",
+        "timeSec": "58",
+        "playerId": "a3m1qts5gur6mtoj3mam4pc7o",
+        "playerName": "Manex Guibelalde",
+        "teamId": "9dqlf92t42brv71kvaet67tm4",
+        "teamName": "Grasshoppers",
+        "partnerEventId": "635"
+      },
+      "3002771361": {
+        "typeId": "19",
+        "eventIdNum": "635",
+        "timeMin": "69",
+        "timeSec": "58",
+        "playerId": "2p2rcdnfn8gsnjrjbbj12p72s",
+        "playerName": "D. Papic",
+        "teamId": "9dqlf92t42brv71kvaet67tm4",
+        "teamName": "Grasshoppers",
+        "partnerEventId": "634"
+      },
+      "3002781157": {
+        "typeId": "18",
+        "eventIdNum": "846",
+        "timeMin": "79",
+        "timeSec": "28",
+        "playerId": "eyo616yfaajgamitd554a4pw4",
+        "playerName": "A. Bacanin",
+        "teamId": "5u18kvqiqhup2vd345dci1069",
+        "teamName": "Basel",
+        "partnerEventId": "847"
+      },
+      "3002781165": {
+        "typeId": "19",
+        "eventIdNum": "847",
+        "timeMin": "79",
+        "timeSec": "28",
+        "playerId": "bbrdybdlcobf8cc9epxzeledw",
+        "playerName": "L. Malachowski",
+        "teamId": "5u18kvqiqhup2vd345dci1069",
+        "teamName": "Basel",
+        "partnerEventId": "846"
+      },
+      "3002781271": {
+        "typeId": "18",
+        "eventIdNum": "848",
+        "timeMin": "79",
+        "timeSec": "36",
+        "playerId": "70kdxr0aur2eq02sd2l6l2olw",
+        "playerName": "G. Koloto",
+        "teamId": "5u18kvqiqhup2vd345dci1069",
+        "teamName": "Basel",
+        "partnerEventId": "849"
+      },
+      "3002781277": {
+        "typeId": "19",
+        "eventIdNum": "849",
+        "timeMin": "79",
+        "timeSec": "36",
+        "playerId": "3tt6p44vr1thvhdx0gw44f6xh",
+        "playerName": "Ž. Celar",
+        "teamId": "5u18kvqiqhup2vd345dci1069",
+        "teamName": "Basel",
+        "partnerEventId": "848"
+      },
+      "3002787001": {
+        "typeId": "18",
+        "eventIdNum": "912",
+        "timeMin": "85",
+        "timeSec": "26",
+        "playerId": "367uiqi4o7c5yshuyvlp91gd0",
+        "playerName": "A. Sow",
+        "teamId": "5u18kvqiqhup2vd345dci1069",
+        "teamName": "Basel",
+        "partnerEventId": "913"
+      },
+      "3002787005": {
+        "typeId": "19",
+        "eventIdNum": "913",
+        "timeMin": "85",
+        "timeSec": "26",
+        "playerId": "12t44b7d5ywv3sbjr1i1xti50",
+        "playerName": "A. Malouda",
+        "teamId": "5u18kvqiqhup2vd345dci1069",
+        "teamName": "Basel",
+        "partnerEventId": "912"
+      }
+    }
   }
 }
