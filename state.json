@@ -274222,7 +274222,7 @@
         "typeId": "18",
         "eventIdNum": "663",
         "timeMin": "75",
-        "timeSec": "45",
+        "timeSec": "35",
         "playerId": "3m27obik4aiqh1r3flyk6hzx0",
         "playerName": "D. Coric",
         "teamId": "1fq3zowe5x1ush6qocmapudhr",
@@ -274233,7 +274233,7 @@
         "typeId": "19",
         "eventIdNum": "664",
         "timeMin": "75",
-        "timeSec": "45",
+        "timeSec": "35",
         "playerId": "exjs7eyullmjaglarsqmaami2",
         "playerName": "J. van der Werff",
         "teamId": "1fq3zowe5x1ush6qocmapudhr",
@@ -275330,6 +275330,35 @@
         "teamId": "5u18kvqiqhup2vd345dci1069",
         "teamName": "Basel",
         "partnerEventId": "912"
+      }
+    }
+  },
+  "2amccclf0x6kxlxkujha5emfo": {
+    "description": "Luzern vs Lugano",
+    "competition": "Super League",
+    "date": "2026-11-29",
+    "substitutions": {
+      "3003175319": {
+        "typeId": "18",
+        "eventIdNum": "154",
+        "timeMin": "16",
+        "timeSec": "27",
+        "playerId": "7424gvk9hiq5up61dj181y66t",
+        "playerName": "K. Behrens",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "155"
+      },
+      "3003175323": {
+        "typeId": "19",
+        "eventIdNum": "155",
+        "timeMin": "16",
+        "timeSec": "27",
+        "playerId": "ytuondt7viem6narft8s22ok",
+        "playerName": "D. Moncada",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "154"
       }
     }
   }
