@@ -98,6 +98,13 @@
     "weight": 1.0
   },
   {
+    "id": "3ydhsw2r2ikpzlmxz0yoesr2s",
+    "firstName": "Teo",
+    "lastName": "Jashari",
+    "dateOfBirth": "2007-08-02",
+    "weight": 1.0
+  },
+  {
     "id": "5lzal6hac79nadke98ptdq1g",
     "firstName": "Oscar",
     "lastName": "Renovales Lopez-Brea",
@@ -140,6 +147,13 @@
     "weight": 1.0
   },
   {
+    "id": "9a4p3vbhye93oq5heso9awm50",
+    "firstName": "David",
+    "lastName": "Saudan",
+    "dateOfBirth": "2007-04-05",
+    "weight": 1.0
+  },
+  {
     "id": "arvavucxwa37vi88djqkazj84",
     "firstName": "Leonardo",
     "lastName": "Ruiz",
@@ -158,6 +172,13 @@
     "firstName": "Ethan",
     "lastName": "Bruchez",
     "dateOfBirth": "2008-04-07",
+    "weight": 1.0
+  },
+  {
+    "id": "efsrjnr9xcm0p9js7xnoudtsk",
+    "firstName": "Eduardo",
+    "lastName": "Iezzi Penteado",
+    "dateOfBirth": "2007-10-11",
     "weight": 1.0
   },
   {
