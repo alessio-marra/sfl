@@ -341,7 +341,105 @@
     "tmcl_id": "cx0b7yl7kqmgay9wn2c3zyjh0",
     "home_name": "Thun",
     "away_name": "St.Gallen",
-    "players": {}
+    "players": {
+      "ag92lrchlo2z1opq3i1loneok": {
+        "player_name": "D. Derbaci",
+        "club_name": "FC Thun",
+        "shirt": "21",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2006-03-25",
+        "status": "In squad, did not play",
+        "week": "15",
+        "match_label": "Thun vs St.Gallen"
+      },
+      "cnsyexfgcdy6m2dfc0l5dfkes": {
+        "player_name": "S. Lengen",
+        "club_name": "FC Thun",
+        "shirt": "80",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2006-09-04",
+        "status": "In squad, did not play",
+        "week": "15",
+        "match_label": "Thun vs St.Gallen"
+      },
+      "blgy8rpn31ugf1g8i27qsx3x0": {
+        "player_name": "O. Mambwa",
+        "club_name": "FC Thun",
+        "shirt": "2",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2008-12-05",
+        "status": "In squad, did not play",
+        "week": "15",
+        "match_label": "Thun vs St.Gallen"
+      },
+      "2wisprsn6msedn7n6hk1wolck": {
+        "player_name": "L. Passavant",
+        "club_name": "FC Thun",
+        "shirt": "54",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2006-03-06",
+        "status": "In squad, did not play",
+        "week": "15",
+        "match_label": "Thun vs St.Gallen"
+      },
+      "aifw5ubx7dl9nh8erwn8li9lg": {
+        "player_name": "T. Spycher",
+        "club_name": "FC Thun",
+        "shirt": "25",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 0.5,
+        "dob": "2004-04-13",
+        "status": "In squad, did not play",
+        "week": "15",
+        "match_label": "Thun vs St.Gallen"
+      },
+      "8ibag83uzcirmb7vycpdxxw5w": {
+        "player_name": "L. Frokaj",
+        "club_name": "FC St.Gallen 1879",
+        "shirt": "20",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2005-04-23",
+        "status": "In squad, did not play",
+        "week": "15",
+        "match_label": "Thun vs St.Gallen"
+      },
+      "an0tzhrx6uhf75uper52ta3o4": {
+        "player_name": "J. Ruiz",
+        "club_name": "FC St.Gallen 1879",
+        "shirt": "74",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2006-10-20",
+        "status": "In squad, did not play",
+        "week": "15",
+        "match_label": "Thun vs St.Gallen"
+      },
+      "2dwb36l3c83msll70wyl16exg": {
+        "player_name": "N. Scherrer",
+        "club_name": "FC St.Gallen 1879",
+        "shirt": "70",
+        "mins": 20.0,
+        "raw_mins": 20,
+        "weight": 1.0,
+        "dob": "2008-04-08",
+        "status": "Came on as sub",
+        "week": "15",
+        "match_label": "Thun vs St.Gallen",
+        "weighted_mins": 20.0
+      }
+    }
   },
   "2bco9prtvgm00nobndfxej5sk": {
     "week": "15",
@@ -349,7 +447,46 @@
     "tmcl_id": "cx0b7yl7kqmgay9wn2c3zyjh0",
     "home_name": "Sion",
     "away_name": "Young Boys",
-    "players": {}
+    "players": {
+      "7p8wvrgk2aucmmrc30uv7j5lg": {
+        "player_name": "W. Boteli",
+        "club_name": "FC Sion",
+        "shirt": "13",
+        "mins": 29.0,
+        "raw_mins": 29,
+        "weight": 1.0,
+        "dob": "2006-07-05",
+        "status": "Came on as sub",
+        "week": "15",
+        "match_label": "Sion vs Young Boys",
+        "weighted_mins": 29.0
+      },
+      "a24422mcs56f2g43iw1jmknis": {
+        "player_name": "L. Chipperfield",
+        "club_name": "FC Sion",
+        "shirt": "21",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 0.5,
+        "dob": "2004-02-14",
+        "status": "In squad, did not play",
+        "week": "15",
+        "match_label": "Sion vs Young Boys"
+      },
+      "canh5hweotiilht8quf90euj8": {
+        "player_name": "E. Etoski",
+        "club_name": "BSC Young Boys",
+        "shirt": "34",
+        "mins": 14.0,
+        "raw_mins": 14,
+        "weight": 1.0,
+        "dob": "2007-04-02",
+        "status": "Came on as sub",
+        "week": "15",
+        "match_label": "Sion vs Young Boys",
+        "weighted_mins": 14.0
+      }
+    }
   },
   "2amccclf0x6kxlxkujha5emfo": {
     "week": "15",
@@ -362,25 +499,27 @@
         "player_name": "Bung Meng Freimann",
         "club_name": "FC Luzern",
         "shirt": "46",
-        "mins": 0.0,
-        "raw_mins": 0,
+        "mins": 90.0,
+        "raw_mins": 90,
         "weight": 1.0,
         "dob": "2005-12-09",
-        "status": "In squad, did not play",
+        "status": "Started",
         "week": "15",
-        "match_label": "Luzern vs Lugano"
+        "match_label": "Luzern vs Lugano",
+        "weighted_mins": 90.0
       },
       "e9i9c07l7cz79zmv0bin1g7bo": {
         "player_name": "Bung Hua Freimann",
         "club_name": "FC Luzern",
         "shirt": "13",
-        "mins": 0.0,
-        "raw_mins": 0,
+        "mins": 7.0,
+        "raw_mins": 14,
         "weight": 0.5,
         "dob": "2004-07-11",
-        "status": "In squad, did not play",
+        "status": "Came on as sub",
         "week": "15",
-        "match_label": "Luzern vs Lugano"
+        "match_label": "Luzern vs Lugano",
+        "weighted_mins": 7.0
       },
       "5g00gq09apkl9bqxgpwext7v8": {
         "player_name": "S. Meyer",
@@ -410,13 +549,14 @@
         "player_name": "N. Toggenburger",
         "club_name": "FC Luzern",
         "shirt": "15",
-        "mins": 0.0,
-        "raw_mins": 0,
+        "mins": 11.0,
+        "raw_mins": 22,
         "weight": 0.5,
         "dob": "2004-03-17",
-        "status": "In squad, did not play",
+        "status": "Came on as sub",
         "week": "15",
-        "match_label": "Luzern vs Lugano"
+        "match_label": "Luzern vs Lugano",
+        "weighted_mins": 11.0
       }
     }
   },
