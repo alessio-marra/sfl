@@ -286453,5 +286453,210 @@
         "partnerEventId": "697"
       }
     }
+  },
+  "8qkd3lgo6cqgi8q1h18wjyms": {
+    "description": "Stade Nyonnais vs Kriens",
+    "competition": "Challenge League",
+    "date": "2026-12-04",
+    "substitutions": {
+      "3005152031": {
+        "typeId": "18",
+        "eventIdNum": "365",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "4jlgd5ln0tf7gtlaqlkr4oiz8",
+        "playerName": "L. Maksutaj",
+        "teamId": "1vgws1udwanpz7n6x1ymhlj9c",
+        "teamName": "Kriens",
+        "partnerEventId": "366"
+      },
+      "3005152037": {
+        "typeId": "19",
+        "eventIdNum": "366",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "bbu4r6xk78dmkfkadvq9afxn8",
+        "playerName": "Y. Bohon Diet",
+        "teamId": "1vgws1udwanpz7n6x1ymhlj9c",
+        "teamName": "Kriens",
+        "partnerEventId": "365"
+      },
+      "3005152773": {
+        "typeId": "18",
+        "eventIdNum": "406",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "5qg0zclpg1kdgtaribzbtg844",
+        "playerName": "M. Aubert",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "407"
+      },
+      "3005152781": {
+        "typeId": "19",
+        "eventIdNum": "407",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "1pvkaht96qssgvbgzrykkby8k",
+        "playerName": "M. Mazzeo",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "406"
+      },
+      "3005159515": {
+        "typeId": "18",
+        "eventIdNum": "451",
+        "timeMin": "51",
+        "timeSec": "38",
+        "playerId": "l3cs4svcg1egw1ctb9qo6m8k",
+        "playerName": "M. Miguel",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "452"
+      },
+      "3005159517": {
+        "typeId": "19",
+        "eventIdNum": "452",
+        "timeMin": "51",
+        "timeSec": "38",
+        "playerId": "a5xb0cwaazropk20z87e8ocno",
+        "playerName": "E. Gashi",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "451"
+      },
+      "3005175057": {
+        "typeId": "18",
+        "eventIdNum": "576",
+        "timeMin": "67",
+        "timeSec": "51",
+        "playerId": "7ycpgv4tzg18xktxl6m1ov4t0",
+        "playerName": "C. Betoubam",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "577"
+      },
+      "3005175063": {
+        "typeId": "19",
+        "eventIdNum": "577",
+        "timeMin": "67",
+        "timeSec": "51",
+        "playerId": "auf9tz27pgo32n3dyh987zq50",
+        "playerName": "E. Ndjoko",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "576"
+      },
+      "3005182047": {
+        "typeId": "18",
+        "eventIdNum": "667",
+        "timeMin": "74",
+        "timeSec": "31",
+        "playerId": "59zv01ilbef55xphbsg8o97h0",
+        "playerName": "B. Mulliqi",
+        "teamId": "1vgws1udwanpz7n6x1ymhlj9c",
+        "teamName": "Kriens",
+        "partnerEventId": "668"
+      },
+      "3005182053": {
+        "typeId": "19",
+        "eventIdNum": "668",
+        "timeMin": "74",
+        "timeSec": "31",
+        "playerId": "59xya91i1pk3jzo87ssu09k44",
+        "playerName": "L. Romano",
+        "teamId": "1vgws1udwanpz7n6x1ymhlj9c",
+        "teamName": "Kriens",
+        "partnerEventId": "667"
+      },
+      "3005182159": {
+        "typeId": "18",
+        "eventIdNum": "669",
+        "timeMin": "74",
+        "timeSec": "40",
+        "playerId": "ceysxzrx25w7743d8my7ftzo5",
+        "playerName": "D. Ulrich",
+        "teamId": "1vgws1udwanpz7n6x1ymhlj9c",
+        "teamName": "Kriens",
+        "partnerEventId": "670"
+      },
+      "3005182165": {
+        "typeId": "19",
+        "eventIdNum": "670",
+        "timeMin": "74",
+        "timeSec": "40",
+        "playerId": "5rs6w235vcsynmiyaa10vau50",
+        "playerName": "Malek Ishuayed",
+        "teamId": "1vgws1udwanpz7n6x1ymhlj9c",
+        "teamName": "Kriens",
+        "partnerEventId": "669"
+      },
+      "3005189413": {
+        "typeId": "18",
+        "eventIdNum": "681",
+        "timeMin": "81",
+        "timeSec": "53",
+        "playerId": "mwzrr0ceor98ctddkbdldez8",
+        "playerName": "Lucas Ribeiro",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "682"
+      },
+      "3005189423": {
+        "typeId": "19",
+        "eventIdNum": "682",
+        "timeMin": "81",
+        "timeSec": "53",
+        "playerId": "6wu24xr09tziwxav5ws7kxno4",
+        "playerName": "J. Mandaka",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "681"
+      },
+      "3005189499": {
+        "typeId": "18",
+        "eventIdNum": "683",
+        "timeMin": "81",
+        "timeSec": "59",
+        "playerId": "7utzvxy7yn8f5p4436vrb9pwq",
+        "playerName": "F. Hysenaj",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "684"
+      },
+      "3005189509": {
+        "typeId": "19",
+        "eventIdNum": "684",
+        "timeMin": "81",
+        "timeSec": "59",
+        "playerId": "e5gjxdlhxqja1duu6pypyjnys",
+        "playerName": "S. Edougué",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "683"
+      },
+      "3005194153": {
+        "typeId": "18",
+        "eventIdNum": "837",
+        "timeMin": "90",
+        "timeSec": "15",
+        "playerId": "443vko3nskw9i9aj1hzevxp79",
+        "playerName": "N. Siegrist",
+        "teamId": "1vgws1udwanpz7n6x1ymhlj9c",
+        "teamName": "Kriens",
+        "partnerEventId": "838"
+      },
+      "3005194155": {
+        "typeId": "19",
+        "eventIdNum": "838",
+        "timeMin": "90",
+        "timeSec": "15",
+        "playerId": "eyaxv9vfwg7y2bdxzq2xy53bo",
+        "playerName": "L. Riedmann",
+        "teamId": "1vgws1udwanpz7n6x1ymhlj9c",
+        "teamName": "Kriens",
+        "partnerEventId": "837"
+      }
+    }
   }
 }
