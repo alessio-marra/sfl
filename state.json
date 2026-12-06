@@ -287639,5 +287639,69 @@
         "partnerEventId": "823"
       }
     }
+  },
+  "7zgsbgjmuh0e6u90lcyvdc7o": {
+    "description": "Rapperswil-Jona vs Xamax",
+    "competition": "Challenge League",
+    "date": "2026-12-06",
+    "substitutions": {
+      "3006179489": {
+        "typeId": "18",
+        "eventIdNum": "308",
+        "timeMin": "37",
+        "timeSec": "40",
+        "playerId": "epbdulzw6jtzidiobkhx9rytw",
+        "playerName": "Y. Ryter",
+        "teamId": "59viwky8c7g3bq3japwgwn4z4",
+        "teamName": "Rapperswil-Jona",
+        "partnerEventId": "309"
+      },
+      "3006179495": {
+        "typeId": "19",
+        "eventIdNum": "309",
+        "timeMin": "37",
+        "timeSec": "40",
+        "playerId": "2salmk8nks432oy74njgpnor8",
+        "playerName": "I. Maslarov",
+        "teamId": "59viwky8c7g3bq3japwgwn4z4",
+        "teamName": "Rapperswil-Jona",
+        "partnerEventId": "308"
+      }
+    }
+  },
+  "78bgpe71vy4ge9hpeas1qsyc": {
+    "description": "Wil vs Etoile Carouge",
+    "competition": "Challenge League",
+    "date": "2026-12-06",
+    "substitutions": {
+      "3006203021": {
+        "typeId": "18",
+        "eventIdNum": "417",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "bg048ojqzfwph45bh422lbch5",
+        "playerName": "B. Caslei",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "418"
+      },
+      "3006203027": {
+        "typeId": "19",
+        "eventIdNum": "418",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "edlca2uve3d8tfczph61jy7oq",
+        "playerName": "M. El Jaouhari",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "417"
+      }
+    }
+  },
+  "2cglvt27trj2wowxqw0bsct1w": {
+    "description": "Basel vs Servette",
+    "competition": "Super League",
+    "date": "2026-12-06",
+    "substitutions": {}
   }
 }
