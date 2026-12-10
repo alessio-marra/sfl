@@ -530,14 +530,14 @@
         "player_name": "J. Simo",
         "club_name": "Servette FC",
         "shirt": "20",
-        "mins": 3.5,
-        "raw_mins": 7,
+        "mins": 4.5,
+        "raw_mins": 9,
         "weight": 0.5,
         "dob": "2004-01-12",
         "status": "Came on as sub",
         "week": "16",
         "match_label": "Basel vs Servette",
-        "weighted_mins": 3.5
+        "weighted_mins": 4.5
       },
       "76x32j82gzrm9x3l1179xamms": {
         "player_name": "M. Wood",
