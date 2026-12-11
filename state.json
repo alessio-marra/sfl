@@ -288554,5 +288554,459 @@
         "partnerEventId": "687"
       }
     }
+  },
+  "9v0tikydc0fuhuep26vv7sb8": {
+    "description": "Stade-Lausanne-Ouchy vs Aarau",
+    "competition": "Challenge League",
+    "date": "2026-12-11",
+    "substitutions": {
+      "3007969289": {
+        "typeId": "18",
+        "eventIdNum": "519",
+        "timeMin": "60",
+        "timeSec": "38",
+        "playerId": "8x30lckzno9kb48lewuzcuiqy",
+        "playerName": "V. Petit",
+        "teamId": "1fq3zowe5x1ush6qocmapudhr",
+        "teamName": "Aarau",
+        "partnerEventId": "520"
+      },
+      "3007969295": {
+        "typeId": "19",
+        "eventIdNum": "520",
+        "timeMin": "60",
+        "timeSec": "38",
+        "playerId": "5y20n052zp9nx6j3kwnkcw9w4",
+        "playerName": "B. Hasani",
+        "teamId": "1fq3zowe5x1ush6qocmapudhr",
+        "teamName": "Aarau",
+        "partnerEventId": "519"
+      },
+      "3007969407": {
+        "typeId": "18",
+        "eventIdNum": "521",
+        "timeMin": "60",
+        "timeSec": "44",
+        "playerId": "33lhl4j1yeny44ipv81kx6xyi",
+        "playerName": "G. Furrer",
+        "teamId": "1fq3zowe5x1ush6qocmapudhr",
+        "teamName": "Aarau",
+        "partnerEventId": "522"
+      },
+      "3007969413": {
+        "typeId": "19",
+        "eventIdNum": "522",
+        "timeMin": "60",
+        "timeSec": "44",
+        "playerId": "bfoijnh2qar1ix6m6cs0ugsiy",
+        "playerName": "H. Koide",
+        "teamId": "1fq3zowe5x1ush6qocmapudhr",
+        "teamName": "Aarau",
+        "partnerEventId": "521"
+      },
+      "3007971413": {
+        "typeId": "18",
+        "eventIdNum": "617",
+        "timeMin": "62",
+        "timeSec": "34",
+        "playerId": "25uikh12frf2jkl2eg09u1hih",
+        "playerName": "B. Conus",
+        "teamId": "dw7wscihb8j6cj5r2maemstci",
+        "teamName": "Stade-Lausanne-Ouchy",
+        "partnerEventId": "618"
+      },
+      "3007971423": {
+        "typeId": "19",
+        "eventIdNum": "618",
+        "timeMin": "62",
+        "timeSec": "34",
+        "playerId": "7c3asx73extld50awe557y3ft",
+        "playerName": "A. Akinola",
+        "teamId": "dw7wscihb8j6cj5r2maemstci",
+        "teamName": "Stade-Lausanne-Ouchy",
+        "partnerEventId": "617"
+      },
+      "3007971637": {
+        "typeId": "18",
+        "eventIdNum": "619",
+        "timeMin": "62",
+        "timeSec": "47",
+        "playerId": "96y3jcdh2q4eoj1se0umz6qdw",
+        "playerName": "R. Freitas",
+        "teamId": "dw7wscihb8j6cj5r2maemstci",
+        "teamName": "Stade-Lausanne-Ouchy",
+        "partnerEventId": "620"
+      },
+      "3007971641": {
+        "typeId": "19",
+        "eventIdNum": "620",
+        "timeMin": "62",
+        "timeSec": "47",
+        "playerId": "67t7n47ewg28wb9dfz3xjyrdg",
+        "playerName": "R. Dantas Fernandes",
+        "teamId": "dw7wscihb8j6cj5r2maemstci",
+        "teamName": "Stade-Lausanne-Ouchy",
+        "partnerEventId": "619"
+      },
+      "3007983591": {
+        "typeId": "18",
+        "eventIdNum": "571",
+        "timeMin": "73",
+        "timeSec": "18",
+        "playerId": "boqm0w70k76fb0uuaougatpwq",
+        "playerName": "M. Dickenmann",
+        "teamId": "1fq3zowe5x1ush6qocmapudhr",
+        "teamName": "Aarau",
+        "partnerEventId": "572"
+      },
+      "3007983609": {
+        "typeId": "19",
+        "eventIdNum": "572",
+        "timeMin": "73",
+        "timeSec": "18",
+        "playerId": "60dem379i61fdirmymoev7ggk",
+        "playerName": "E. Jordan",
+        "teamId": "1fq3zowe5x1ush6qocmapudhr",
+        "teamName": "Aarau",
+        "partnerEventId": "571"
+      },
+      "3007991269": {
+        "typeId": "18",
+        "eventIdNum": "611",
+        "timeMin": "80",
+        "timeSec": "11",
+        "playerId": "3m27obik4aiqh1r3flyk6hzx0",
+        "playerName": "D. Coric",
+        "teamId": "1fq3zowe5x1ush6qocmapudhr",
+        "teamName": "Aarau",
+        "partnerEventId": "612"
+      },
+      "3007991275": {
+        "typeId": "19",
+        "eventIdNum": "612",
+        "timeMin": "80",
+        "timeSec": "11",
+        "playerId": "2kgvn1lt5yjsixg13fj0cidt6",
+        "playerName": "A. Beka Beka",
+        "teamId": "1fq3zowe5x1ush6qocmapudhr",
+        "teamName": "Aarau",
+        "partnerEventId": "611"
+      },
+      "3007991345": {
+        "typeId": "18",
+        "eventIdNum": "613",
+        "timeMin": "80",
+        "timeSec": "17",
+        "playerId": "asg0277qek5q1z0m43bs8y415",
+        "playerName": "R. Baturina",
+        "teamId": "1fq3zowe5x1ush6qocmapudhr",
+        "teamName": "Aarau",
+        "partnerEventId": "614"
+      },
+      "3007991349": {
+        "typeId": "19",
+        "eventIdNum": "614",
+        "timeMin": "80",
+        "timeSec": "17",
+        "playerId": "aldebe7qu65xgtgaoo7ho8x78",
+        "playerName": "M. Guindo",
+        "teamId": "1fq3zowe5x1ush6qocmapudhr",
+        "teamName": "Aarau",
+        "partnerEventId": "613"
+      },
+      "3007991803": {
+        "typeId": "18",
+        "eventIdNum": "740",
+        "timeMin": "81",
+        "timeSec": "0",
+        "playerId": "5mminfo9hgamtyb4eiqu0hgk4",
+        "playerName": "Cobel Sow",
+        "teamId": "dw7wscihb8j6cj5r2maemstci",
+        "teamName": "Stade-Lausanne-Ouchy",
+        "partnerEventId": "741"
+      },
+      "3007991809": {
+        "typeId": "19",
+        "eventIdNum": "741",
+        "timeMin": "81",
+        "timeSec": "0",
+        "playerId": "beuca35gbc5n2fk0hs668sjmy",
+        "playerName": "J. Nkama",
+        "teamId": "dw7wscihb8j6cj5r2maemstci",
+        "teamName": "Stade-Lausanne-Ouchy",
+        "partnerEventId": "740"
+      },
+      "3007995223": {
+        "typeId": "18",
+        "eventIdNum": "799",
+        "timeMin": "87",
+        "timeSec": "6",
+        "playerId": "4cx2lrfuxc7vq0l7z4g8kqsd0",
+        "playerName": "D. Moussadek",
+        "teamId": "dw7wscihb8j6cj5r2maemstci",
+        "teamName": "Stade-Lausanne-Ouchy",
+        "partnerEventId": "800"
+      },
+      "3007995225": {
+        "typeId": "19",
+        "eventIdNum": "800",
+        "timeMin": "87",
+        "timeSec": "6",
+        "playerId": "6n5kfknpmx4f1u9e0iukyqove",
+        "playerName": "L. Hajrulahu",
+        "teamId": "dw7wscihb8j6cj5r2maemstci",
+        "teamName": "Stade-Lausanne-Ouchy",
+        "partnerEventId": "799"
+      },
+      "3007995277": {
+        "typeId": "18",
+        "eventIdNum": "801",
+        "timeMin": "87",
+        "timeSec": "7",
+        "playerId": "8sw7j56zdm3wbbofcv1901ogk",
+        "playerName": "I. Kaloga",
+        "teamId": "dw7wscihb8j6cj5r2maemstci",
+        "teamName": "Stade-Lausanne-Ouchy",
+        "partnerEventId": "802"
+      },
+      "3007995281": {
+        "typeId": "19",
+        "eventIdNum": "802",
+        "timeMin": "87",
+        "timeSec": "7",
+        "playerId": "cn50ovb03kkng0f0sxqadmx3o",
+        "playerName": "J. Carrasco",
+        "teamId": "dw7wscihb8j6cj5r2maemstci",
+        "teamName": "Stade-Lausanne-Ouchy",
+        "partnerEventId": "801"
+      }
+    }
+  },
+  "93za8nhgqtghalrvl0tmquc4": {
+    "description": "Etoile Carouge vs Stade Nyonnais",
+    "competition": "Challenge League",
+    "date": "2026-12-11",
+    "substitutions": {
+      "3007948131": {
+        "typeId": "18",
+        "eventIdNum": "472",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "7ycpgv4tzg18xktxl6m1ov4t0",
+        "playerName": "C. Betoubam",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "473"
+      },
+      "3007948137": {
+        "typeId": "19",
+        "eventIdNum": "473",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "32hz9akli4s09ib1fzsa0go44",
+        "playerName": "R. Londja",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "472"
+      },
+      "3007948209": {
+        "typeId": "18",
+        "eventIdNum": "474",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "28jcbu3nwb16j9ws4qtf19v1m",
+        "playerName": "R. Correia",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "475"
+      },
+      "3007948219": {
+        "typeId": "19",
+        "eventIdNum": "475",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "wpoornaq4npl818loqa71vro",
+        "playerName": "R. Philippin",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "474"
+      },
+      "3007972893": {
+        "typeId": "18",
+        "eventIdNum": "649",
+        "timeMin": "66",
+        "timeSec": "31",
+        "playerId": "7utzvxy7yn8f5p4436vrb9pwq",
+        "playerName": "F. Hysenaj",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "650"
+      },
+      "3007972895": {
+        "typeId": "19",
+        "eventIdNum": "650",
+        "timeMin": "66",
+        "timeSec": "31",
+        "playerId": "e5gjxdlhxqja1duu6pypyjnys",
+        "playerName": "S. Edougué",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "649"
+      },
+      "3007972993": {
+        "typeId": "18",
+        "eventIdNum": "651",
+        "timeMin": "66",
+        "timeSec": "36",
+        "playerId": "c5rl83717n1m3qptarfsv132t",
+        "playerName": "E. Akichi",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "652"
+      },
+      "3007973001": {
+        "typeId": "19",
+        "eventIdNum": "652",
+        "timeMin": "66",
+        "timeSec": "36",
+        "playerId": "9dbhqp45xya5rulyokd1vglxw",
+        "playerName": "F. Ahuissou",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "651"
+      },
+      "3007975433": {
+        "typeId": "18",
+        "eventIdNum": "528",
+        "timeMin": "68",
+        "timeSec": "42",
+        "playerId": "c4qfna1t0zw84cfi3l562lsl",
+        "playerName": "B. Céspedes",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "529"
+      },
+      "3007975439": {
+        "typeId": "19",
+        "eventIdNum": "529",
+        "timeMin": "68",
+        "timeSec": "42",
+        "playerId": "edlca2uve3d8tfczph61jy7oq",
+        "playerName": "M. El Jaouhari",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "528"
+      },
+      "3007982397": {
+        "typeId": "18",
+        "eventIdNum": "718",
+        "timeMin": "74",
+        "timeSec": "52",
+        "playerId": "l3cs4svcg1egw1ctb9qo6m8k",
+        "playerName": "M. Miguel",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "719"
+      },
+      "3007982403": {
+        "typeId": "19",
+        "eventIdNum": "719",
+        "timeMin": "74",
+        "timeSec": "52",
+        "playerId": "bd50h6omze0r1xrfjeeldgj6c",
+        "playerName": "M. Ishuayed",
+        "teamId": "7ojn2md1nwcl4ehjymylxflut",
+        "teamName": "Stade Nyonnais",
+        "partnerEventId": "718"
+      },
+      "3007988293": {
+        "typeId": "18",
+        "eventIdNum": "618",
+        "timeMin": "79",
+        "timeSec": "56",
+        "playerId": "8he8hrrscpzuvsumbpw2tgv10",
+        "playerName": "L. Essiena",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "619"
+      },
+      "3007988307": {
+        "typeId": "19",
+        "eventIdNum": "619",
+        "timeMin": "79",
+        "timeSec": "56",
+        "playerId": "dhspbpkoejclwnwm6kgaixht6",
+        "playerName": "R. Alves",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "618"
+      },
+      "3007988409": {
+        "typeId": "18",
+        "eventIdNum": "620",
+        "timeMin": "80",
+        "timeSec": "2",
+        "playerId": "d6ffps9c9eknqa5f2aombxdlg",
+        "playerName": "O. Correia",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "621"
+      },
+      "3007988417": {
+        "typeId": "19",
+        "eventIdNum": "621",
+        "timeMin": "80",
+        "timeSec": "2",
+        "playerId": "5lzal6hac79nadke98ptdq1g",
+        "playerName": "O. Renovales",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "620"
+      },
+      "3007988721": {
+        "typeId": "18",
+        "eventIdNum": "622",
+        "timeMin": "80",
+        "timeSec": "17",
+        "playerId": "83y79wk9m9jwwkigrmlkz6xka",
+        "playerName": "Itaitinga",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "623"
+      },
+      "3007988727": {
+        "typeId": "19",
+        "eventIdNum": "623",
+        "timeMin": "80",
+        "timeSec": "17",
+        "playerId": "cg6fya2e31uwd38x0zirpug6i",
+        "playerName": "M. Holcbecher",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "622"
+      },
+      "3007996031": {
+        "typeId": "18",
+        "eventIdNum": "736",
+        "timeMin": "91",
+        "timeSec": "22",
+        "playerId": "92rz6sr2nhhlwmkfrsua0iyac",
+        "playerName": "F. Hoxha",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "737"
+      },
+      "3007996033": {
+        "typeId": "19",
+        "eventIdNum": "737",
+        "timeMin": "91",
+        "timeSec": "22",
+        "playerId": "2594x40m6gqiwvfgzafgwdpii",
+        "playerName": "M. Tsoungui",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "736"
+      }
+    }
   }
 }
