@@ -289057,6 +289057,182 @@
         "teamId": "96jxcq0onij7zd9rwwkal8q1l",
         "teamName": "Lausanne-Sport",
         "partnerEventId": "279"
+      },
+      "3008714015": {
+        "typeId": "18",
+        "eventIdNum": "384",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "9tgwyvago2lpzjd273u30setw",
+        "playerName": "E. Molebe",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "385"
+      },
+      "3008714021": {
+        "typeId": "19",
+        "eventIdNum": "385",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "3qcjzsb466tfri5yrj35wztw4",
+        "playerName": "L. Nene",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "384"
+      },
+      "3008725319": {
+        "typeId": "18",
+        "eventIdNum": "669",
+        "timeMin": "63",
+        "timeSec": "22",
+        "playerId": "ahof39nb4cz6xbqgqon20pd04",
+        "playerName": "B. Guirassy",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "670"
+      },
+      "3008725327": {
+        "typeId": "19",
+        "eventIdNum": "670",
+        "timeMin": "63",
+        "timeSec": "22",
+        "playerId": "4gksusc509n6j8ljhyegzgxk9",
+        "playerName": "C. Fassnacht",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "669"
+      },
+      "3008725357": {
+        "typeId": "18",
+        "eventIdNum": "671",
+        "timeMin": "63",
+        "timeSec": "26",
+        "playerId": "1zx0huwj0czivtoq6kvfb5roq",
+        "playerName": "A. Virginius",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "672"
+      },
+      "3008725363": {
+        "typeId": "19",
+        "eventIdNum": "672",
+        "timeMin": "63",
+        "timeSec": "26",
+        "playerId": "canh5hweotiilht8quf90euj8",
+        "playerName": "E. Etoski",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "671"
+      },
+      "3008725483": {
+        "typeId": "18",
+        "eventIdNum": "673",
+        "timeMin": "63",
+        "timeSec": "36",
+        "playerId": "dx47szytc8vttuj4rcn4yzdre",
+        "playerName": "I. Schmidt",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "674"
+      },
+      "3008725491": {
+        "typeId": "19",
+        "eventIdNum": "674",
+        "timeMin": "63",
+        "timeSec": "36",
+        "playerId": "6qb4ce3qzlcvjdaluqom2vhuc",
+        "playerName": "S. Bukinac",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "673"
+      },
+      "3008729717": {
+        "typeId": "18",
+        "eventIdNum": "734",
+        "timeMin": "71",
+        "timeSec": "42",
+        "playerId": "bf6s84lavpij33riqec7y8445",
+        "playerName": "S. Essende",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "735"
+      },
+      "3008729719": {
+        "typeId": "19",
+        "eventIdNum": "735",
+        "timeMin": "71",
+        "timeSec": "42",
+        "playerId": "iz7cpjfkljo61ndnc8o3nm22",
+        "playerName": "K. Sène",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "734"
+      },
+      "3008734515": {
+        "typeId": "18",
+        "eventIdNum": "797",
+        "timeMin": "80",
+        "timeSec": "22",
+        "playerId": "7z00z2y66vadv1ge09y6ypixg",
+        "playerName": "A. Sanches",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "798"
+      },
+      "3008734523": {
+        "typeId": "19",
+        "eventIdNum": "798",
+        "timeMin": "80",
+        "timeSec": "22",
+        "playerId": "cag46lcr9rbj6593ftfegc0lw",
+        "playerName": "D. Pech",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "797"
+      },
+      "3008736389": {
+        "typeId": "18",
+        "eventIdNum": "686",
+        "timeMin": "84",
+        "timeSec": "1",
+        "playerId": "615ger5z8xeb36lqke8rz7od0",
+        "playerName": "S. NDiaye",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "687"
+      },
+      "3008736391": {
+        "typeId": "19",
+        "eventIdNum": "687",
+        "timeMin": "84",
+        "timeSec": "1",
+        "playerId": "csd7qb9u0a9am2ltse9w31uz8",
+        "playerName": "T. Bergvall",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "686"
+      },
+      "3008736529": {
+        "typeId": "18",
+        "eventIdNum": "688",
+        "timeMin": "84",
+        "timeSec": "15",
+        "playerId": "8lx7ynn9g358g7icf8f0jxjx0",
+        "playerName": "I. Bah Mendes",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "689"
+      },
+      "3008736533": {
+        "typeId": "19",
+        "eventIdNum": "689",
+        "timeMin": "84",
+        "timeSec": "15",
+        "playerId": "1n0y675l767w55pipq5lgj1zp",
+        "playerName": "F. Mollet",
+        "teamId": "96jxcq0onij7zd9rwwkal8q1l",
+        "teamName": "Lausanne-Sport",
+        "partnerEventId": "688"
       }
     }
   },
