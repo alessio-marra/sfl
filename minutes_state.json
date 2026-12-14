@@ -10235,6 +10235,18 @@
         "week": "17",
         "match_label": "Yverdon Sport vs Rapperswil-Jona"
       },
+      "4s5zp2mug0zhbdh7sd1qnljpw": {
+        "player_name": "B. Karica",
+        "club_name": "FC Rapperswil-Jona",
+        "shirt": "46",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2010-01-04",
+        "status": "In squad, did not play",
+        "week": "17",
+        "match_label": "Yverdon Sport vs Rapperswil-Jona"
+      },
       "4yhdcuu74b6tpt775q7rokahg": {
         "player_name": "M. Kurtishi",
         "club_name": "FC Rapperswil-Jona",
@@ -10640,14 +10652,14 @@
         "player_name": "Y. Bohon Diet",
         "club_name": "SC Kriens",
         "shirt": "25",
-        "mins": 61,
-        "raw_mins": 72,
+        "mins": 62,
+        "raw_mins": 73,
         "weight": 1.0,
         "dob": "2005-01-04",
         "status": "Started",
         "week": "17",
         "match_label": "Winterthur vs Kriens",
-        "weighted_mins": 72.0,
+        "weighted_mins": 73.0,
         "week_cap": 360
       },
       "80v0m72fcdpzdvplkacok989g": {
@@ -10669,13 +10681,13 @@
         "club_name": "SC Kriens",
         "shirt": "13",
         "mins": 53,
-        "raw_mins": 62,
+        "raw_mins": 63,
         "weight": 1.0,
         "dob": "2007-06-18",
         "status": "Started",
         "week": "17",
         "match_label": "Winterthur vs Kriens",
-        "weighted_mins": 62.0,
+        "weighted_mins": 63.0,
         "week_cap": 360
       },
       "akvdcamsit9bzn18wx5hrws9g": {
@@ -10710,14 +10722,14 @@
         "player_name": "L. Romano",
         "club_name": "SC Kriens",
         "shirt": "26",
-        "mins": 8,
-        "raw_mins": 18,
+        "mins": 7,
+        "raw_mins": 17,
         "weight": 0.5,
         "dob": "2004-04-13",
         "status": "Came on as sub",
         "week": "17",
         "match_label": "Winterthur vs Kriens",
-        "weighted_mins": 9.0,
+        "weighted_mins": 8.5,
         "week_cap": 360
       },
       "anytf8f31v7ax37yaznkdnbbo": {
