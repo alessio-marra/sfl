@@ -468,13 +468,14 @@
         "player_name": "S. Meyer",
         "club_name": "FC Luzern",
         "shirt": "71",
-        "mins": 0.0,
-        "raw_mins": 0,
+        "mins": 12.0,
+        "raw_mins": 12,
         "weight": 1.0,
         "dob": "2006-04-21",
-        "status": "In squad, did not play",
+        "status": "Came on as sub",
         "week": "17",
-        "match_label": "Luzern vs Servette"
+        "match_label": "Luzern vs Servette",
+        "weighted_mins": 12.0
       },
       "vbn0ij9ljlgjk2cdy4q1uj9w": {
         "player_name": "E. Sadikaj",
