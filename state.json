@@ -311673,5 +311673,532 @@
         "partnerEventId": "593"
       }
     }
+  },
+  "2ibrxxi0qm9cntavpy2eek6xg": {
+    "description": "Thun vs Sion",
+    "competition": "Super League",
+    "date": "2026-12-20",
+    "substitutions": {
+      "3011560355": {
+        "typeId": "18",
+        "eventIdNum": "457",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "bgso1x93bjkk2pcjwugolzyzt",
+        "playerName": "K. Hajrizi",
+        "teamId": "b9fc1umgats16gk6wr769wh8a",
+        "teamName": "Sion",
+        "partnerEventId": "458"
+      },
+      "3011560369": {
+        "typeId": "19",
+        "eventIdNum": "458",
+        "timeMin": "45",
+        "timeSec": "0",
+        "playerId": "a7ehmifoznpz11r08q58yzgx6",
+        "playerName": "N. Sow",
+        "teamId": "b9fc1umgats16gk6wr769wh8a",
+        "teamName": "Sion",
+        "partnerEventId": "457"
+      },
+      "3011582461": {
+        "typeId": "18",
+        "eventIdNum": "543",
+        "timeMin": "61",
+        "timeSec": "47",
+        "playerId": "ag92lrchlo2z1opq3i1loneok",
+        "playerName": "D. Derbaci",
+        "teamId": "6u0uaryouca843tojxzgwulr2",
+        "teamName": "Thun",
+        "partnerEventId": "544"
+      },
+      "3011582477": {
+        "typeId": "19",
+        "eventIdNum": "544",
+        "timeMin": "61",
+        "timeSec": "47",
+        "playerId": "9idaop0my5t0o4vrme7ynofai",
+        "playerName": "N. Maier",
+        "teamId": "6u0uaryouca843tojxzgwulr2",
+        "teamName": "Thun",
+        "partnerEventId": "543"
+      },
+      "3011582703": {
+        "typeId": "18",
+        "eventIdNum": "545",
+        "timeMin": "61",
+        "timeSec": "58",
+        "playerId": "7t8si63b154j9a09mt3wy21hw",
+        "playerName": "M. Gutbub",
+        "teamId": "6u0uaryouca843tojxzgwulr2",
+        "teamName": "Thun",
+        "partnerEventId": "546"
+      },
+      "3011582715": {
+        "typeId": "19",
+        "eventIdNum": "546",
+        "timeMin": "61",
+        "timeSec": "58",
+        "playerId": "5zr7c0xefkk2tmtrw30srieqc",
+        "playerName": "R. Braschi",
+        "teamId": "6u0uaryouca843tojxzgwulr2",
+        "teamName": "Thun",
+        "partnerEventId": "545"
+      },
+      "3011590267": {
+        "typeId": "18",
+        "eventIdNum": "664",
+        "timeMin": "69",
+        "timeSec": "39",
+        "playerId": "1ae2q6d1nrcaqjzsuf3ecpm95",
+        "playerName": "R. Nivokazi",
+        "teamId": "b9fc1umgats16gk6wr769wh8a",
+        "teamName": "Sion",
+        "partnerEventId": "665"
+      },
+      "3011590273": {
+        "typeId": "19",
+        "eventIdNum": "665",
+        "timeMin": "69",
+        "timeSec": "39",
+        "playerId": "7p8wvrgk2aucmmrc30uv7j5lg",
+        "playerName": "W. Boteli",
+        "teamId": "b9fc1umgats16gk6wr769wh8a",
+        "teamName": "Sion",
+        "partnerEventId": "664"
+      },
+      "3011594393": {
+        "typeId": "18",
+        "eventIdNum": "676",
+        "timeMin": "74",
+        "timeSec": "47",
+        "playerId": "84dmxlclmh9hv0ee5dqzqkyne",
+        "playerName": "F. Fehr",
+        "teamId": "6u0uaryouca843tojxzgwulr2",
+        "teamName": "Thun",
+        "partnerEventId": "677"
+      },
+      "3011594403": {
+        "typeId": "19",
+        "eventIdNum": "677",
+        "timeMin": "74",
+        "timeSec": "47",
+        "playerId": "8vff1o17dbib8d7nrkbdy08ru",
+        "playerName": "T. Strannegård",
+        "teamId": "6u0uaryouca843tojxzgwulr2",
+        "teamName": "Thun",
+        "partnerEventId": "676"
+      },
+      "3011594255": {
+        "typeId": "18",
+        "eventIdNum": "674",
+        "timeMin": "74",
+        "timeSec": "48",
+        "playerId": "21wz5azwuu0y9843udcjeytxw",
+        "playerName": "P. Kristal",
+        "teamId": "6u0uaryouca843tojxzgwulr2",
+        "teamName": "Thun",
+        "partnerEventId": "675"
+      },
+      "3011594265": {
+        "typeId": "19",
+        "eventIdNum": "675",
+        "timeMin": "74",
+        "timeSec": "48",
+        "playerId": "e1aopqv9jb779vo6qgj9d0wlw",
+        "playerName": "A. Ilic",
+        "teamId": "6u0uaryouca843tojxzgwulr2",
+        "teamName": "Thun",
+        "partnerEventId": "674"
+      },
+      "3011596999": {
+        "typeId": "18",
+        "eventIdNum": "728",
+        "timeMin": "77",
+        "timeSec": "59",
+        "playerId": "5frvf0owdyg0dtc8ckinrf2p6",
+        "playerName": "D. Rrudhani",
+        "teamId": "b9fc1umgats16gk6wr769wh8a",
+        "teamName": "Sion",
+        "partnerEventId": "729"
+      },
+      "3011597005": {
+        "typeId": "19",
+        "eventIdNum": "729",
+        "timeMin": "77",
+        "timeSec": "59",
+        "playerId": "9w8ka8b5aaxqaqlnit33glkb8",
+        "playerName": "F. Surdez",
+        "teamId": "b9fc1umgats16gk6wr769wh8a",
+        "teamName": "Sion",
+        "partnerEventId": "728"
+      }
+    }
+  },
+  "2hym1t6z42cpe336f87lklhxw": {
+    "description": "Servette vs Young Boys",
+    "competition": "Super League",
+    "date": "2026-12-20",
+    "substitutions": {
+      "3011578997": {
+        "typeId": "18",
+        "eventIdNum": "458",
+        "timeMin": "56",
+        "timeSec": "49",
+        "playerId": "9km5yidmp0mbjrqqxlapdztre",
+        "playerName": "A. Gigović",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "459"
+      },
+      "3011579007": {
+        "typeId": "19",
+        "eventIdNum": "459",
+        "timeMin": "56",
+        "timeSec": "49",
+        "playerId": "61r6igcudl4mbfr19doqr4n3d",
+        "playerName": "S. Lauper",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "458"
+      },
+      "3011579075": {
+        "typeId": "18",
+        "eventIdNum": "460",
+        "timeMin": "56",
+        "timeSec": "50",
+        "playerId": "4gksusc509n6j8ljhyegzgxk9",
+        "playerName": "C. Fassnacht",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "461"
+      },
+      "3011579085": {
+        "typeId": "19",
+        "eventIdNum": "461",
+        "timeMin": "56",
+        "timeSec": "50",
+        "playerId": "ahof39nb4cz6xbqgqon20pd04",
+        "playerName": "B. Guirassy",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "460"
+      },
+      "3011592585": {
+        "typeId": "18",
+        "eventIdNum": "554",
+        "timeMin": "70",
+        "timeSec": "54",
+        "playerId": "1zx0huwj0czivtoq6kvfb5roq",
+        "playerName": "A. Virginius",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "555"
+      },
+      "3011592595": {
+        "typeId": "19",
+        "eventIdNum": "555",
+        "timeMin": "70",
+        "timeSec": "54",
+        "playerId": "iz7cpjfkljo61ndnc8o3nm22",
+        "playerName": "K. Sène",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "554"
+      },
+      "3011593739": {
+        "typeId": "18",
+        "eventIdNum": "587",
+        "timeMin": "72",
+        "timeSec": "19",
+        "playerId": "4ailqzdhrb1nct63qnanpb5lg",
+        "playerName": "J. Sida",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "588"
+      },
+      "3011593743": {
+        "typeId": "19",
+        "eventIdNum": "588",
+        "timeMin": "72",
+        "timeSec": "19",
+        "playerId": "diu1p03bogaua3qvqvkqq83kk",
+        "playerName": "T. Lopes",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "587"
+      },
+      "3011602711": {
+        "typeId": "18",
+        "eventIdNum": "667",
+        "timeMin": "82",
+        "timeSec": "19",
+        "playerId": "bf6s84lavpij33riqec7y8445",
+        "playerName": "S. Essende",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "668"
+      },
+      "3011602717": {
+        "typeId": "19",
+        "eventIdNum": "668",
+        "timeMin": "82",
+        "timeSec": "19",
+        "playerId": "cag46lcr9rbj6593ftfegc0lw",
+        "playerName": "D. Pech",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "667"
+      },
+      "3011602991": {
+        "typeId": "18",
+        "eventIdNum": "669",
+        "timeMin": "82",
+        "timeSec": "23",
+        "playerId": "7z00z2y66vadv1ge09y6ypixg",
+        "playerName": "A. Sanches",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "670"
+      },
+      "3011602995": {
+        "typeId": "19",
+        "eventIdNum": "670",
+        "timeMin": "82",
+        "timeSec": "23",
+        "playerId": "canh5hweotiilht8quf90euj8",
+        "playerName": "E. Etoski",
+        "teamId": "5fd9f9bti2cdgb6r1lf8l2bc7",
+        "teamName": "Young Boys",
+        "partnerEventId": "669"
+      },
+      "3011603401": {
+        "typeId": "18",
+        "eventIdNum": "679",
+        "timeMin": "82",
+        "timeSec": "56",
+        "playerId": "88h5b1mjn92tuaqcoekzxqh3o",
+        "playerName": "T. Allix",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "680"
+      },
+      "3011603407": {
+        "typeId": "19",
+        "eventIdNum": "680",
+        "timeMin": "82",
+        "timeSec": "56",
+        "playerId": "76x32j82gzrm9x3l1179xamms",
+        "playerName": "M. Wood",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "679"
+      },
+      "3011607829": {
+        "typeId": "18",
+        "eventIdNum": "732",
+        "timeMin": "87",
+        "timeSec": "31",
+        "playerId": "33yauarx84sam5u05vgyqxfxl",
+        "playerName": "J. Karlsson",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "733"
+      },
+      "3011607831": {
+        "typeId": "19",
+        "eventIdNum": "733",
+        "timeMin": "87",
+        "timeSec": "31",
+        "playerId": "9qztg0hybzpm1og4dh2z0s89h",
+        "playerName": "S. Mráz",
+        "teamId": "ccwv4ymbs3u0q8xaby4hqb0jz",
+        "teamName": "Servette",
+        "partnerEventId": "732"
+      }
+    }
+  },
+  "2iov2h79t3dvqrc9ybev3u2ac": {
+    "description": "Vaduz vs Lugano",
+    "competition": "Super League",
+    "date": "2026-12-20",
+    "substitutions": {
+      "3011358675": {
+        "typeId": "18",
+        "eventIdNum": "127",
+        "timeMin": "14",
+        "timeSec": "57",
+        "playerId": "eqhi765dtajivacuf134i1rai",
+        "playerName": "J. Cabrera",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "128"
+      },
+      "3011358681": {
+        "typeId": "19",
+        "eventIdNum": "128",
+        "timeMin": "14",
+        "timeSec": "57",
+        "playerId": "d80rrpbe92m4307k5vr6l8zx1",
+        "playerName": "B. Büchel",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "127"
+      },
+      "3011374823": {
+        "typeId": "18",
+        "eventIdNum": "339",
+        "timeMin": "37",
+        "timeSec": "25",
+        "playerId": "9kk1jjde4h2xveol0sfibr8d0",
+        "playerName": "D. Kelvin",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "340"
+      },
+      "3011374825": {
+        "typeId": "19",
+        "eventIdNum": "340",
+        "timeMin": "37",
+        "timeSec": "25",
+        "playerId": "62un9vzd314di4v502bkida1g",
+        "playerName": "Martim Marques",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "339"
+      },
+      "3011420021": {
+        "typeId": "18",
+        "eventIdNum": "621",
+        "timeMin": "56",
+        "timeSec": "7",
+        "playerId": "3g68xop0q3soh8uf8xew8wn2t",
+        "playerName": "E. Alioski",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "622"
+      },
+      "3011420033": {
+        "typeId": "19",
+        "eventIdNum": "622",
+        "timeMin": "56",
+        "timeSec": "7",
+        "playerId": "5nuj1qknhzifclomzjrhil8us",
+        "playerName": "B. Castro",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "621"
+      },
+      "3011420177": {
+        "typeId": "18",
+        "eventIdNum": "623",
+        "timeMin": "56",
+        "timeSec": "15",
+        "playerId": "59dtrk7ly4lepf7s0gywhu51w",
+        "playerName": "E. Pihlström",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "624"
+      },
+      "3011420187": {
+        "typeId": "19",
+        "eventIdNum": "624",
+        "timeMin": "56",
+        "timeSec": "15",
+        "playerId": "bmm78ziormtva1c4tjznkom50",
+        "playerName": "Daniel Dos Santos",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "623"
+      },
+      "3011429241": {
+        "typeId": "18",
+        "eventIdNum": "515",
+        "timeMin": "63",
+        "timeSec": "47",
+        "playerId": "dldvsl5cgnzd5pqfm2h9uq3h0",
+        "playerName": "C. Konietzke",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "516"
+      },
+      "3011429247": {
+        "typeId": "19",
+        "eventIdNum": "516",
+        "timeMin": "63",
+        "timeSec": "47",
+        "playerId": "2ki38l98zj6rvt2h5iuxoxtrd",
+        "playerName": "M. Hammerich",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "515"
+      },
+      "3011440945": {
+        "typeId": "18",
+        "eventIdNum": "831",
+        "timeMin": "74",
+        "timeSec": "39",
+        "playerId": "5sbj1q3tlng1yb73hu3np0lm2",
+        "playerName": "J. Bichsel",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "832"
+      },
+      "3011440951": {
+        "typeId": "19",
+        "eventIdNum": "832",
+        "timeMin": "74",
+        "timeSec": "39",
+        "playerId": "atlsphwnmh7qiw3d10mhfgyl0",
+        "playerName": "Carbone",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "831"
+      },
+      "3011441217": {
+        "typeId": "18",
+        "eventIdNum": "833",
+        "timeMin": "74",
+        "timeSec": "51",
+        "playerId": "a9k5ncqj3tzsz63bpvbqscus",
+        "playerName": "B. Karimov",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "834"
+      },
+      "3011441229": {
+        "typeId": "19",
+        "eventIdNum": "834",
+        "timeMin": "74",
+        "timeSec": "51",
+        "playerId": "4sa40st446rekhvz11hafgbo4",
+        "playerName": "C. Raffa",
+        "teamId": "btqfm8txcvhi29sddmc9nr68",
+        "teamName": "Lugano",
+        "partnerEventId": "833"
+      },
+      "3011448223": {
+        "typeId": "18",
+        "eventIdNum": "616",
+        "timeMin": "80",
+        "timeSec": "58",
+        "playerId": "cilk4jdge6x8rz043g84wistm",
+        "playerName": "M. Monsberger",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "617"
+      },
+      "3011448227": {
+        "typeId": "19",
+        "eventIdNum": "617",
+        "timeMin": "80",
+        "timeSec": "58",
+        "playerId": "ceeraj4iucjg6wavseu9i06i",
+        "playerName": "D. Djokic",
+        "teamId": "9kxht4usspzkeyosl567vjrs2",
+        "teamName": "Vaduz",
+        "partnerEventId": "616"
+      }
+    }
   }
 }
