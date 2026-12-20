@@ -197,7 +197,7 @@
   },
   {
     "id": "4lz1tc8wjji6ll44ks8w7k6qc",
-    "firstName": "Diego Emerson",
+    "firstName": "Diego",
     "lastName": "Mina",
     "dateOfBirth": "2005-08-12",
     "weight": 1.0
@@ -424,6 +424,13 @@
     "firstName": "Corsin",
     "lastName": "Konietzke",
     "dateOfBirth": "2006-06-21",
+    "weight": 1.0
+  },
+  {
+    "id": "1eew9rldjtrfzfkaxkejeb4lw",
+    "firstName": "Sarjon",
+    "lastName": "Fetaj",
+    "dateOfBirth": "2008-01-05",
     "weight": 1.0
   },
   {
