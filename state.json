@@ -291884,6 +291884,28 @@
         "teamName": "Etoile Carouge",
         "partnerEventId": "663"
       },
+      "3010492703": {
+        "typeId": "18",
+        "eventIdNum": "711",
+        "timeMin": "80",
+        "timeSec": "58",
+        "playerId": "a2l4qtk0h6nopddwizy7xkh61",
+        "playerName": "I. Strohbach",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "712"
+      },
+      "3010492707": {
+        "typeId": "19",
+        "eventIdNum": "712",
+        "timeMin": "80",
+        "timeSec": "58",
+        "playerId": "6ie5odpn7psitk1lcdd68b09g",
+        "playerName": "M. Dubosson",
+        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
+        "teamName": "Etoile Carouge",
+        "partnerEventId": "711"
+      },
       "3010493105": {
         "typeId": "18",
         "eventIdNum": "643",
@@ -291905,28 +291927,6 @@
         "teamId": "59viwky8c7g3bq3japwgwn4z4",
         "teamName": "Rapperswil-Jona",
         "partnerEventId": "643"
-      },
-      "3010492703": {
-        "typeId": "18",
-        "eventIdNum": "711",
-        "timeMin": "81",
-        "timeSec": "6",
-        "playerId": "a2l4qtk0h6nopddwizy7xkh61",
-        "playerName": "I. Strohbach",
-        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
-        "teamName": "Etoile Carouge",
-        "partnerEventId": "712"
-      },
-      "3010492707": {
-        "typeId": "19",
-        "eventIdNum": "712",
-        "timeMin": "81",
-        "timeSec": "6",
-        "playerId": "6ie5odpn7psitk1lcdd68b09g",
-        "playerName": "M. Dubosson",
-        "teamId": "c3njr6p0pl0j0bsvazdc1jffw",
-        "teamName": "Etoile Carouge",
-        "partnerEventId": "711"
       },
       "3010505899": {
         "typeId": "18",
@@ -292005,7 +292005,7 @@
         "typeId": "18",
         "eventIdNum": "252",
         "timeMin": "28",
-        "timeSec": "24",
+        "timeSec": "26",
         "playerId": "d8n51u9zqf35s4z8565dv1hbd",
         "playerName": "V. Fazliu",
         "teamId": "1zamjwj53fwzcw97cs9awc3hr",
@@ -292016,7 +292016,7 @@
         "typeId": "19",
         "eventIdNum": "253",
         "timeMin": "28",
-        "timeSec": "24",
+        "timeSec": "26",
         "playerId": "4u3a2of48aik9mqbdhryluelm",
         "playerName": "R. Golliard",
         "teamId": "1zamjwj53fwzcw97cs9awc3hr",
