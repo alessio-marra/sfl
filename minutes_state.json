@@ -197,7 +197,96 @@
     "tmcl_id": "cx0b7yl7kqmgay9wn2c3zyjh0",
     "home_name": "Vaduz",
     "away_name": "Lugano",
-    "players": {}
+    "players": {
+      "9kb67r0b4yc9q3g9607nih91w": {
+        "player_name": "L. Celentano",
+        "club_name": "FC Vaduz",
+        "shirt": "37",
+        "mins": 90.0,
+        "raw_mins": 90,
+        "weight": 1.0,
+        "dob": "2006-10-21",
+        "status": "Started",
+        "week": "18",
+        "match_label": "Vaduz vs Lugano",
+        "weighted_mins": 90.0
+      },
+      "dldvsl5cgnzd5pqfm2h9uq3h0": {
+        "player_name": "C. Konietzke",
+        "club_name": "FC Vaduz",
+        "shirt": "26",
+        "mins": 64.0,
+        "raw_mins": 64,
+        "weight": 1.0,
+        "dob": "2006-06-21",
+        "status": "Started",
+        "week": "18",
+        "match_label": "Vaduz vs Lugano",
+        "weighted_mins": 64.0
+      },
+      "2pn8sdsirddumo2usvzf9kglw": {
+        "player_name": "L. Dalipi",
+        "club_name": "FC Vaduz",
+        "shirt": "11",
+        "mins": 90.0,
+        "raw_mins": 90,
+        "weight": 1.0,
+        "dob": "2006-05-23",
+        "status": "Started",
+        "week": "18",
+        "match_label": "Vaduz vs Lugano",
+        "weighted_mins": 90.0
+      },
+      "dpdsyn6l2oqdyiskbjg4pdsk": {
+        "player_name": "M. Beeli",
+        "club_name": "FC Vaduz",
+        "shirt": "14",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 0.5,
+        "dob": "2004-02-05",
+        "status": "In squad, did not play",
+        "week": "18",
+        "match_label": "Vaduz vs Lugano"
+      },
+      "463dlxday21orkmjn42nrkz6c": {
+        "player_name": "G. Ajdin",
+        "club_name": "FC Lugano",
+        "shirt": "23",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2007-01-13",
+        "status": "In squad, did not play",
+        "week": "18",
+        "match_label": "Vaduz vs Lugano"
+      },
+      "8n1cio18on8sy1456tqctgtg4": {
+        "player_name": "N. Gamba",
+        "club_name": "FC Lugano",
+        "shirt": "41",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2006-07-10",
+        "status": "In squad, did not play",
+        "week": "18",
+        "match_label": "Vaduz vs Lugano"
+      },
+      "4sa40st446rekhvz11hafgbo4": {
+        "player_name": "C. Raffa",
+        "club_name": "FC Lugano",
+        "shirt": "33",
+        "mins": 15.0,
+        "raw_mins": 15,
+        "weight": 1.0,
+        "dob": "2007-04-07",
+        "status": "Came on as sub",
+        "week": "18",
+        "match_label": "Vaduz vs Lugano",
+        "weighted_mins": 15.0
+      }
+    }
   },
   "2hym1t6z42cpe336f87lklhxw": {
     "week": "18",
@@ -205,7 +294,46 @@
     "tmcl_id": "cx0b7yl7kqmgay9wn2c3zyjh0",
     "home_name": "Servette",
     "away_name": "Young Boys",
-    "players": {}
+    "players": {
+      "vc2knr7mu8n12alvmx7fzj10": {
+        "player_name": "T. Ouattara",
+        "club_name": "Servette FC",
+        "shirt": "77",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2005-05-25",
+        "status": "In squad, did not play",
+        "week": "18",
+        "match_label": "Servette vs Young Boys"
+      },
+      "76x32j82gzrm9x3l1179xamms": {
+        "player_name": "M. Wood",
+        "club_name": "Servette FC",
+        "shirt": "43",
+        "mins": 7.0,
+        "raw_mins": 7,
+        "weight": 1.0,
+        "dob": "2009-07-14",
+        "status": "Came on as sub",
+        "week": "18",
+        "match_label": "Servette vs Young Boys",
+        "weighted_mins": 7.0
+      },
+      "canh5hweotiilht8quf90euj8": {
+        "player_name": "E. Etoski",
+        "club_name": "BSC Young Boys",
+        "shirt": "34",
+        "mins": 7.0,
+        "raw_mins": 7,
+        "weight": 1.0,
+        "dob": "2007-04-02",
+        "status": "Came on as sub",
+        "week": "18",
+        "match_label": "Servette vs Young Boys",
+        "weighted_mins": 7.0
+      }
+    }
   },
   "2ibrxxi0qm9cntavpy2eek6xg": {
     "week": "18",
@@ -213,7 +341,145 @@
     "tmcl_id": "cx0b7yl7kqmgay9wn2c3zyjh0",
     "home_name": "Thun",
     "away_name": "Sion",
-    "players": {}
+    "players": {
+      "blgy8rpn31ugf1g8i27qsx3x0": {
+        "player_name": "O. Mambwa",
+        "club_name": "FC Thun",
+        "shirt": "2",
+        "mins": 90.0,
+        "raw_mins": 90,
+        "weight": 1.0,
+        "dob": "2008-12-05",
+        "status": "Started",
+        "week": "18",
+        "match_label": "Thun vs Sion",
+        "weighted_mins": 90.0
+      },
+      "2wisprsn6msedn7n6hk1wolck": {
+        "player_name": "L. Passavant",
+        "club_name": "FC Thun",
+        "shirt": "54",
+        "mins": 90.0,
+        "raw_mins": 90,
+        "weight": 1.0,
+        "dob": "2006-03-06",
+        "status": "Started",
+        "week": "18",
+        "match_label": "Thun vs Sion",
+        "weighted_mins": 90.0
+      },
+      "ag92lrchlo2z1opq3i1loneok": {
+        "player_name": "D. Derbaci",
+        "club_name": "FC Thun",
+        "shirt": "21",
+        "mins": 62.0,
+        "raw_mins": 62,
+        "weight": 1.0,
+        "dob": "2006-03-25",
+        "status": "Started",
+        "week": "18",
+        "match_label": "Thun vs Sion",
+        "weighted_mins": 62.0
+      },
+      "1eew9rldjtrfzfkaxkejeb4lw": {
+        "player_name": "S. Fetaj",
+        "club_name": "FC Thun",
+        "shirt": "56",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2008-01-05",
+        "status": "In squad, did not play",
+        "week": "18",
+        "match_label": "Thun vs Sion"
+      },
+      "e1aopqv9jb779vo6qgj9d0wlw": {
+        "player_name": "A. Ilic",
+        "club_name": "FC Thun",
+        "shirt": "52",
+        "mins": 15.0,
+        "raw_mins": 15,
+        "weight": 1.0,
+        "dob": "2008-05-03",
+        "status": "Came on as sub",
+        "week": "18",
+        "match_label": "Thun vs Sion",
+        "weighted_mins": 15.0
+      },
+      "9x74zsr35hoilwyygkvzsxfro": {
+        "player_name": "A. Maaroufi",
+        "club_name": "FC Thun",
+        "shirt": "58",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2005-11-03",
+        "status": "In squad, did not play",
+        "week": "18",
+        "match_label": "Thun vs Sion"
+      },
+      "aifw5ubx7dl9nh8erwn8li9lg": {
+        "player_name": "T. Spycher",
+        "club_name": "FC Thun",
+        "shirt": "25",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 0.5,
+        "dob": "2004-04-13",
+        "status": "In squad, did not play",
+        "week": "18",
+        "match_label": "Thun vs Sion"
+      },
+      "7p8wvrgk2aucmmrc30uv7j5lg": {
+        "player_name": "W. Boteli",
+        "club_name": "FC Sion",
+        "shirt": "13",
+        "mins": 20.0,
+        "raw_mins": 20,
+        "weight": 1.0,
+        "dob": "2006-07-05",
+        "status": "Came on as sub",
+        "week": "18",
+        "match_label": "Thun vs Sion",
+        "weighted_mins": 20.0
+      },
+      "a24422mcs56f2g43iw1jmknis": {
+        "player_name": "L. Chipperfield",
+        "club_name": "FC Sion",
+        "shirt": "21",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 0.5,
+        "dob": "2004-02-14",
+        "status": "In squad, did not play",
+        "week": "18",
+        "match_label": "Thun vs Sion"
+      },
+      "2gcdbekdku9rg41j9o3zwnxn8": {
+        "player_name": "A. Llukes",
+        "club_name": "FC Sion",
+        "shirt": "22",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2008-07-21",
+        "status": "In squad, did not play",
+        "week": "18",
+        "match_label": "Thun vs Sion"
+      },
+      "8ufyjnwuopoiibrpvyx5p4m50": {
+        "player_name": "D. M\u00f6schinger",
+        "club_name": "FC Sion",
+        "shirt": "24",
+        "mins": 0.0,
+        "raw_mins": 0,
+        "weight": 1.0,
+        "dob": "2008-01-10",
+        "status": "In squad, did not play",
+        "week": "18",
+        "match_label": "Thun vs Sion"
+      }
+    }
   },
   "2gv8s5vm7adgb37ywg0xzudck": {
     "week": "18",
@@ -465,18 +731,6 @@
         "week": "18",
         "match_label": "Grasshoppers vs Luzern",
         "weighted_mins": 90.0
-      },
-      "96shns01v0gt3xknabprr4h04": {
-        "player_name": "N. Krasniqi",
-        "club_name": "Grasshopper Club Z\u00fcrich",
-        "shirt": "48",
-        "mins": 0.0,
-        "raw_mins": 0,
-        "weight": 1.0,
-        "dob": "2010-02-10",
-        "status": "In squad, did not play",
-        "week": "18",
-        "match_label": "Grasshoppers vs Luzern"
       },
       "2p2rcdnfn8gsnjrjbbj12p72s": {
         "player_name": "D. Papic",
