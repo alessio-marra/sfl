@@ -11118,14 +11118,14 @@
         "player_name": "L. Schreiber",
         "club_name": "FC Wil 1900",
         "shirt": "19",
-        "mins": 68,
-        "raw_mins": 85,
+        "mins": 67,
+        "raw_mins": 84,
         "weight": 1.0,
         "dob": "2006-05-26",
         "status": "Started",
         "week": "18",
         "match_label": "Wil vs Stade-Lausanne-Ouchy",
-        "weighted_mins": 85.0,
+        "weighted_mins": 84.0,
         "week_cap": 458
       },
       "ci5o6s3gnwvvvjz8gs13z3wgk": {
@@ -11498,14 +11498,14 @@
         "player_name": "M. Dubosson",
         "club_name": "Etoile Carouge FC",
         "shirt": "24",
-        "mins": 4.0,
-        "raw_mins": 8,
+        "mins": 4.5,
+        "raw_mins": 9,
         "weight": 0.5,
         "dob": "2004-11-24",
         "status": "Came on as sub",
         "week": "18",
         "match_label": "Rapperswil-Jona vs Etoile Carouge",
-        "weighted_mins": 4.0
+        "weighted_mins": 4.5
       },
       "e1vdfbwpeopk8vczhd24zp1ck": {
         "player_name": "E. Januario",
