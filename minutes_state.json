@@ -824,14 +824,14 @@
         "player_name": "S. Wyss",
         "club_name": "FC Luzern",
         "shirt": "17",
-        "mins": 4.0,
-        "raw_mins": 4,
+        "mins": 5.0,
+        "raw_mins": 5,
         "weight": 1.0,
         "dob": "2008-05-03",
         "status": "Came on as sub",
         "week": "18",
         "match_label": "Grasshoppers vs Luzern",
-        "weighted_mins": 4.0
+        "weighted_mins": 5.0
       }
     }
   },
