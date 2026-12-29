@@ -539,6 +539,13 @@
     "weight": 1.0
   },
   {
+    "id": "akvdcamsit9bzn18wx5hrws9g",
+    "firstName": "Elio",
+    "lastName": "Rufener",
+    "dateOfBirth": "2007-02-12",
+    "weight": 1.0
+  },
+  {
     "id": "dpdsyn6l2oqdyiskbjg4pdsk",
     "firstName": "Mischa Andrea",
     "lastName": "Beeli",
@@ -1512,13 +1519,6 @@
     "weight": 1.0
   },
   {
-    "id": "akvdcamsit9bzn18wx5hrws9g",
-    "firstName": "Elio",
-    "lastName": "Rufener",
-    "dateOfBirth": "2007-02-12",
-    "weight": 1.0
-  },
-  {
     "id": "anytf8f31v7ax37yaznkdnbbo",
     "firstName": "Pascal",
     "lastName": "Utz",
@@ -1538,6 +1538,13 @@
     "lastName": "Jetzer",
     "dateOfBirth": "2006-01-24",
     "weight": 1.0
+  },
+  {
+    "id": "smqlcbho1s0ewiclycurmxhw",
+    "firstName": "Liburn",
+    "lastName": "Azemi",
+    "dateOfBirth": "2004-09-23",
+    "weight": 0.5
   },
   {
     "id": "wkrs6a5c4qupvijtisakal90",
